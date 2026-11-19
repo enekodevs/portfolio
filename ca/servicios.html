@@ -36,7 +36,7 @@
   "url": "https://enekodevs.com/ca/servicios",
   "email": "eneko.devs@gmail.com",
   "areaServed": ["España", "Cataluña"],
-  "serviceType": ["Desarrollo web a medida", "Aplicaciones de cálculo", "Configuradores de producto 3D", "Herramientas de presupuesto", "Dashboards", "PWA"],
+  "serviceType": ["Desarrollo web a medida", "Aplicaciones de cálculo", "Configuradores de producto 3D", "Herramientas de presupuesto", "Dashboards", "PWA", "Webs en Framer"],
   "founder": {
     "@type": "Person",
     "@id": "https://enekodevs.com/#person",
@@ -171,6 +171,9 @@
   /* ---------- SERVICIOS (tarjetas) ---------- */
   .servicios{background:var(--paper)}
   .cards{display:grid;gap:16px;margin-top:48px}
+  .serv-framer{margin-top:28px;max-width:760px;color:var(--ink-2);font-size:1rem;line-height:1.6}
+  .serv-framer strong{color:var(--ink)}
+  .serv-framer a{color:var(--cobalt);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}
   .ncard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 28px 30px;position:relative;overflow:hidden;transition:.32s var(--ease)}
   .ncard::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--cobalt);transition:width .35s var(--ease)}
   .ncard:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.ncard:hover::before{width:100%}
@@ -360,6 +363,7 @@
       <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-dashboard.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.5.t">Dashboards i back-office</h3><p data-i18n="serv.5.p">Panells d'operació: usuaris, mètriques, facturació, auth amb OAuth, plans i permisos. Supabase + RLS des del primer dia.</p></article>
       <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-pwa.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.6.t">PWA + desplegament continu</h3><p data-i18n="serv.6.p">Apps instal·lables, mode offline, desplegament automàtic a Cloudflare o Vercel, domini propi i SEO tècnic cuidat.</p></article>
     </div>
+    <p class="serv-framer reveal" data-i18n-html="serv.framer">Prefereixes una web que el teu equip editi sense tocar codi? També la faig amb <strong>Framer</strong>: amb el seu CMS perquè actualitzis tu els continguts i, on cal, peces a mida en codi (3D, efectes). Un exemple: <a href="https://bloque-norte.framer.website/" target="_blank" rel="noopener">Bloque Norte →</a></p>
   </div>
 </section>
 
@@ -574,6 +578,7 @@
     "serv.3.t":"Configuradores de producto","serv.3.p":"El cliente elige medidas, materiales y acabados; la app calcula precio y envía el pedido al ERP o por email.",
     "serv.4.t":"Visualizadores 3D técnicos","serv.4.p":"Modelos paramétricos en navegador con Three.js: rotación, capas, mediciones y exportación a OBJ/DXF.",
     "serv.5.t":"Dashboards y back-office","serv.5.p":"Paneles de operación: usuarios, métricas, facturación, auth con OAuth, planes y permisos. Supabase + RLS desde el día uno.",
+    "serv.framer":"¿Prefieres una web que tu equipo edite sin tocar código? También la hago en <strong>Framer</strong>: con su CMS para que actualices tú los contenidos y, donde hace falta, piezas a medida en código (3D, efectos). Un ejemplo: <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte →</a>",
     "serv.6.t":"PWA + despliegue continuo","serv.6.p":"Apps instalables, modo offline, despliegue automático en Cloudflare o Vercel, dominio propio y SEO técnico cuidado.",
     "proc.eyebrow":"Cómo trabajo","proc.title":"Un ritmo semanal, <em>demos cada viernes.</em>","proc.lead":"Sin agencias por medio. Sin meses de silencio. Cada semana hay algo que tocar y una decisión por tomar.","proc.deliv":"Entregable",
     "proc.p1.fase":"Fase 01","proc.p1.time":"30–45 min","proc.p1.t":"Conversación inicial","proc.p1.p":"Me cuentas el problema y lo que has probado. Salimos con un mini-diagnóstico por escrito y una primera estimación de alcance.","proc.p1.deliv":"Documento de una página con objetivo, riesgos y siguiente paso.",
@@ -607,6 +612,7 @@
     "serv.3.t":"Configuradors de producte","serv.3.p":"El client tria mides, materials i acabats; l'app calcula el preu i envia la comanda a l'ERP o per email.",
     "serv.4.t":"Visualitzadors 3D tècnics","serv.4.p":"Models paramètrics al navegador amb Three.js: rotació, capes, mesuraments i exportació a OBJ/DXF.",
     "serv.5.t":"Dashboards i back-office","serv.5.p":"Panells d'operació: usuaris, mètriques, facturació, auth amb OAuth, plans i permisos. Supabase + RLS des del primer dia.",
+    "serv.framer":"Prefereixes una web que el teu equip editi sense tocar codi? També la faig amb <strong>Framer</strong>: amb el seu CMS perquè actualitzis tu els continguts i, on cal, peces a mida en codi (3D, efectes). Un exemple: <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte →</a>",
     "serv.6.t":"PWA + desplegament continu","serv.6.p":"Apps instal·lables, mode offline, desplegament automàtic a Cloudflare o Vercel, domini propi i SEO tècnic cuidat.",
     "proc.eyebrow":"Com treballo","proc.title":"Un ritme setmanal, <em>demos cada divendres.</em>","proc.lead":"Sense agències pel mig. Sense mesos de silenci. Cada setmana hi ha alguna cosa per tocar i una decisió per prendre.","proc.deliv":"Entregable",
     "proc.p1.fase":"Fase 01","proc.p1.time":"30–45 min","proc.p1.t":"Conversa inicial","proc.p1.p":"M'expliques el problema i el que has provat. En sortim amb un mini-diagnòstic per escrit i una primera estimació d'abast.","proc.p1.deliv":"Document d'una pàgina amb objectiu, riscos i següent pas.",
@@ -640,6 +646,7 @@
     "serv.3.t":"Product configurators","serv.3.p":"The client picks sizes, materials and finishes; the app computes the price and sends the order to the ERP or by email.",
     "serv.4.t":"Technical 3D viewers","serv.4.p":"Parametric models in the browser with Three.js: rotation, layers, measurements and export to OBJ/DXF.",
     "serv.5.t":"Dashboards and back-office","serv.5.p":"Operations panels: users, metrics, billing, OAuth auth, plans and permissions. Supabase + RLS from day one.",
+    "serv.framer":"Prefer a website your team can edit without touching code? I also build it in <strong>Framer</strong>: with its CMS so you update the content yourself and, where needed, custom pieces in code (3D, effects). One example: <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte →</a>",
     "serv.6.t":"PWA + continuous deployment","serv.6.p":"Installable apps, offline mode, automatic deployment on Cloudflare or Vercel, your own domain and careful technical SEO.",
     "proc.eyebrow":"How I work","proc.title":"A weekly rhythm, <em>demos every Friday.</em>","proc.lead":"No agencies in between. No months of silence. Every week there's something to touch and a decision to make.","proc.deliv":"Deliverable",
     "proc.p1.fase":"Phase 01","proc.p1.time":"30–45 min","proc.p1.t":"Initial conversation","proc.p1.p":"You tell me the problem and what you've tried. We come out with a written mini-diagnosis and a first scope estimate.","proc.p1.deliv":"One-page document with goal, risks and next step.",
