@@ -311,8 +311,8 @@
      la tarjeta, asi el efecto 3D se ve igual en cualquier tamano. */
   .g3d{ --g3d-cab:92px;
     --g3d-libre:max(240px, calc(100svh - var(--g3d-cab) - 16px));
-    --g3d-w:min(max(58vw, min(300px, 74vw)), 1100px, calc(var(--g3d-libre) * 1.25 - 150px));
-    position:relative; width:100vw; margin-left:calc(50% - 50vw); height:calc(var(--g3d-w) * .77 + 115px); margin-top:2.6rem; overflow:hidden; perspective:calc(var(--g3d-w) * 3.02); perspective-origin:50% 50%; touch-action:pan-y; cursor:grab; user-select:none; }
+    --g3d-w:min(max(80vw, min(300px, 74vw)), 1400px, calc(var(--g3d-libre) * 1.6));
+    position:relative; width:100vw; margin-left:calc(50% - 50vw); height:calc(var(--g3d-w) * .64 + 110px); margin-top:2.6rem; overflow:hidden; perspective:calc(var(--g3d-w) * 3.02); perspective-origin:50% 50%; touch-action:pan-y; cursor:grab; user-select:none; }
   @media(max-width:1140px){ .g3d{ --g3d-cab:130px; } }
   @media(max-width:520px){ .g3d{ --g3d-cab:115px; } }
   .g3d.dragging{ cursor:grabbing; }
