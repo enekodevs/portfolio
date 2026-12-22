@@ -189,7 +189,7 @@
   @media (prefers-reduced-motion: reduce){.reveal{opacity:1!important;transform:none!important;transition:none}html{scroll-behavior:auto}}
   /* --- Sobre mi: traido de index.html, misma fuente --- */
   .sobre{background:var(--paper)}
-  .sobre .grid{display:grid;gap:48px;align-items:start}
+  .sobre .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:48px;align-items:start}
   .sobre .big{font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.16;letter-spacing:-.025em;margin-top:18px}
   .sobre .big em{font-style:normal;color:var(--cobalt)}
   .sobre p{margin-bottom:14px;color:var(--ink-2)}.sobre p.first{margin-top:24px}
@@ -197,6 +197,8 @@
   .meta div{background:var(--card);padding:20px}
   .meta .k{font-family:'IBM Plex Mono',monospace;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
   .meta .v{font-family:'Archivo',sans-serif;font-weight:700;font-size:1.02rem;margin-top:7px}
+  @media(max-width:420px){.meta div{padding:9px}}
+  .yo{display:block;width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;object-position:76% 28%;border-radius:18px;margin-bottom:22px}
   .avail{display:inline-flex;align-items:center;gap:9px;font-family:'IBM Plex Mono',monospace;font-size:.74rem;color:var(--ink-2);margin-bottom:18px;border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:var(--card)}
   .avail .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(47,158,99,.22)}
   @media (min-width:900px){ .sobre .grid{grid-template-columns:1.1fr .9fr;gap:70px} }
@@ -248,18 +250,19 @@
       <div class="grid">
         <div>
           <span class="eyebrow" data-i18n="about.eyebrow">Sobre mi</span>
-          <h1 class="big" data-i18n-html="about.big">Enginyeria de programari aplicada a <em>problemes reals de negoci.</em></h1>
-          <p class="first" data-i18n="about.p1">Sóc l'Eneko Navarrete. Construeixo aplicacions web a mida per a qui té un problema tècnic concret i necessita una eina per al seu cas — no un SaaS genèric que només cobreix el 60%.</p>
-          <p data-i18n="about.p2">Faig cada web per al negoci concret que la farà servir, i dissenyo aplicacions on la lògica importa —càlculs correctes, dades persistents i exportacions que un client es pot endur al taller.</p>
+          <h1 class="big" data-i18n-html="about.big">Faig webs i eines <em>per a negocis concrets.</em></h1>
+          <p class="first" data-i18n="about.p1">Sóc l'Eneko Navarrete, autònom al Berguedà. Faig pàgines web per a negocis petits, i eines a mida per a qui té un problema que un programa genèric no resol.</p>
+          <p data-i18n="about.p2">Parles sempre amb mi, del primer missatge a l'entrega. El preu va tancat per escrit abans de començar i el domini queda a nom teu.</p>
           <p data-i18n-html="about.framer">També faig webs amb Framer quan el que demana el negoci és que el seu equip les editi sense tocar codi: amb el seu CMS i, on cal, peces a mida en codi (3D, efectes). Un exemple és <a href="https://bloque-norte.framer.website/" target="_blank" rel="noopener">Bloque Norte</a>, la web d’un rocòdrom inventat.</p>
           <p style="margin-top:28px">
-            <a class="btn" href="/ca/contacto"><span data-i18n="about.cta">Explica'm el teu problema</span>
+            <a class="btn" href="/ca/contacto"><span data-i18n="about.cta">Explica'm què fas</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </p>
         </div>
         <div>
+          <img class="yo" src="/screenshots/eneko-hero-gris.avif" alt="Retrat de l'Eneko Navarrete" decoding="async">
           <span class="avail"><span class="dot"></span><span data-i18n="about.avail">Disponible per a nous projectes</span></span>
-          <div class="meta"><div><div class="k" data-i18n="about.k1">Base</div><div class="v" data-i18n="about.v1">Espanya · remot</div></div><div><div class="k" data-i18n="about.k2">Focus</div><div class="v" data-i18n="about.v2">Web tècnica</div></div><div><div class="k" data-i18n="about.k3">Idiomes</div><div class="v">ES · CA · EN</div></div><div><div class="k" data-i18n="about.k4">Resposta</div><div class="v">&lt; 48 h</div></div></div>
+          <div class="meta"><div><div class="k" data-i18n="about.k1">Base</div><div class="v" data-i18n="about.v1">Berguedà · remot</div></div><div><div class="k" data-i18n="about.k2">Focus</div><div class="v" data-i18n="about.v2">Webs a mida</div></div><div><div class="k" data-i18n="about.k3">Idiomes</div><div class="v">ES · CA · EN</div></div><div><div class="k" data-i18n="about.k4">Resposta</div><div class="v">&lt; 48 h</div></div></div>
         </div>
       </div>
     </section>
@@ -295,17 +298,17 @@
    es:{
     "ptitle":"Sobre mí — Eneko Navarrete",
     "nav.home":"Inicio","nav.work":"Trabajo","nav.services":"Servicios","nav.caso":"Caso DomesLab","nav.about":"Sobre mí",
-    "about.eyebrow":"Sobre mí","about.big":"Ingeniería de software aplicada a <em>problemas reales de negocio.</em>","about.p1":"Soy Eneko Navarrete. Construyo aplicaciones web a medida para quien tiene un problema técnico concreto y necesita una herramienta para su caso — no un SaaS genérico que solo cubre el 60%.","about.framer":"También hago webs en Framer cuando lo que pide el negocio es que su equipo las edite sin tocar código: con su CMS y, donde hace falta, piezas a medida en código (3D, efectos). Un ejemplo es <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte</a>, la web de un rocódromo inventado.","about.p2":"Hago cada web para el negocio concreto que la va a usar, y diseño aplicaciones donde la lógica importa —cálculos correctos, datos persistentes y exportaciones que un cliente puede llevarse al taller.","about.avail":"Disponible para nuevos proyectos","about.k1":"Base","about.v1":"España · remoto","about.k2":"Foco","about.v2":"Web técnica","about.k3":"Idiomas","about.k4":"Respuesta","about.cta":"Cuéntame tu problema","nav.contact":"Contacto","nav.cta":"Enviar email","nav.theme":"Cambiar entre tema claro y oscuro",
+    "about.eyebrow":"Sobre mí","about.big":"Hago webs y herramientas <em>para negocios concretos.</em>","about.p1":"Soy Eneko Navarrete, autónomo en el Berguedà. Hago páginas web para negocios pequeños, y herramientas a medida para quien tiene un problema que un programa genérico no resuelve.","about.framer":"También hago webs en Framer cuando lo que pide el negocio es que su equipo las edite sin tocar código: con su CMS y, donde hace falta, piezas a medida en código (3D, efectos). Un ejemplo es <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte</a>, la web de un rocódromo inventado.","about.p2":"Hablas siempre conmigo, del primer mensaje a la entrega. El precio va cerrado por escrito antes de empezar y el dominio queda a tu nombre.","about.avail":"Disponible para nuevos proyectos","about.k1":"Base","about.v1":"Berguedà · remoto","about.k2":"Foco","about.v2":"Webs a medida","about.k3":"Idiomas","about.k4":"Respuesta","about.cta":"Cuéntame qué haces","nav.contact":"Contacto","nav.cta":"Enviar email","nav.theme":"Cambiar entre tema claro y oscuro",
    },
    ca:{
     "ptitle":"Sobre mi — Eneko Navarrete",
     "nav.home":"Inici","nav.work":"Feina","nav.services":"Serveis","nav.caso":"Cas DomesLab","nav.about":"Sobre mi",
-    "about.eyebrow":"Sobre mi","about.big":"Enginyeria de programari aplicada a <em>problemes reals de negoci.</em>","about.p1":"Sóc l'Eneko Navarrete. Construeixo aplicacions web a mida per a qui té un problema tècnic concret i necessita una eina per al seu cas — no un SaaS genèric que només cobreix el 60%.","about.framer":"També faig webs amb Framer quan el que demana el negoci és que el seu equip les editi sense tocar codi: amb el seu CMS i, on cal, peces a mida en codi (3D, efectes). Un exemple és <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte</a>, la web d’un rocòdrom inventat.","about.p2":"Faig cada web per al negoci concret que la farà servir, i dissenyo aplicacions on la lògica importa —càlculs correctes, dades persistents i exportacions que un client es pot endur al taller.","about.avail":"Disponible per a nous projectes","about.k1":"Base","about.v1":"Espanya · remot","about.k2":"Focus","about.v2":"Web tècnica","about.k3":"Idiomes","about.k4":"Resposta","about.cta":"Explica'm el teu problema","nav.contact":"Contacte","nav.cta":"Enviar email","nav.theme":"Canviar entre tema clar i fosc",
+    "about.eyebrow":"Sobre mi","about.big":"Faig webs i eines <em>per a negocis concrets.</em>","about.p1":"Sóc l'Eneko Navarrete, autònom al Berguedà. Faig pàgines web per a negocis petits, i eines a mida per a qui té un problema que un programa genèric no resol.","about.framer":"També faig webs amb Framer quan el que demana el negoci és que el seu equip les editi sense tocar codi: amb el seu CMS i, on cal, peces a mida en codi (3D, efectes). Un exemple és <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte</a>, la web d’un rocòdrom inventat.","about.p2":"Parles sempre amb mi, del primer missatge a l'entrega. El preu va tancat per escrit abans de començar i el domini queda a nom teu.","about.avail":"Disponible per a nous projectes","about.k1":"Base","about.v1":"Berguedà · remot","about.k2":"Focus","about.v2":"Webs a mida","about.k3":"Idiomes","about.k4":"Resposta","about.cta":"Explica'm què fas","nav.contact":"Contacte","nav.cta":"Enviar email","nav.theme":"Canviar entre tema clar i fosc",
    },
    en:{
     "ptitle":"About — Eneko Navarrete",
     "nav.home":"Home","nav.work":"Work","nav.services":"Services","nav.caso":"DomesLab case","nav.about":"About",
-    "about.eyebrow":"About me","about.big":"Software engineering applied to <em>real business problems.</em>","about.p1":"I'm Eneko Navarrete. I build custom web apps for people with a specific technical problem who need a tool for their case — not a generic SaaS that only covers 60%.","about.framer":"I also build websites in Framer when the business needs its team to edit them without touching code: with its CMS and, where needed, custom pieces in code (3D, effects). One example is <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte</a>, the website of a made-up bouldering gym.","about.p2":"I build each website for the specific business that will use it, and I design apps where the logic matters —correct calculations, persistent data and exports a client can take to the workshop.","about.avail":"Available for new projects","about.k1":"Based in","about.v1":"Spain · remote","about.k2":"Focus","about.v2":"Technical web","about.k3":"Languages","about.k4":"Response","about.cta":"Tell me your problem","nav.contact":"Contact","nav.cta":"Send email","nav.theme":"Toggle light / dark theme",
+    "about.eyebrow":"About me","about.big":"I build websites and tools <em>for specific businesses.</em>","about.p1":"I'm Eneko Navarrete, self-employed and based near Barcelona. I make websites for small businesses, and custom tools for people whose problem a generic program does not solve.","about.framer":"I also build websites in Framer when the business needs its team to edit them without touching code: with its CMS and, where needed, custom pieces in code (3D, effects). One example is <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte</a>, the website of a made-up bouldering gym.","about.p2":"You always talk to me, from the first message to delivery. The price is fixed in writing before we start and the domain is in your name.","about.avail":"Available for new projects","about.k1":"Based in","about.v1":"Spain · remote","about.k2":"Focus","about.v2":"Custom websites","about.k3":"Languages","about.k4":"Response","about.cta":"Tell me what you do","nav.contact":"Contact","nav.cta":"Send email","nav.theme":"Toggle light / dark theme",
    }
   };
   window.I18N=I18N;

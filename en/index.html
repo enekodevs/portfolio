@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title data-i18n-title="ptitle">enekodevs — Eneko Navarrete, custom technical web apps</title>
-<meta name="description" content="Custom calculators, configurators, 3D and websites for businesses, shipped to production, not left as demos. Eneko Navarrete, web developer near Barcelona, Spain.">
+<title data-i18n-title="ptitle">enekodevs — Websites for small business · Eneko Navarrete</title>
+<meta name="description" content="Websites for small businesses at €590, VAT included, with the price fixed in writing. Custom calculators and 3D configurators too. Eneko Navarrete, web developer near Barcelona, Spain.">
 <link rel="canonical" href="https://enekodevs.com/en/">
 <link rel="alternate" hreflang="es" href="https://enekodevs.com/">
 <link rel="alternate" hreflang="ca" href="https://enekodevs.com/ca/">
@@ -13,8 +13,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Eneko Navarrete">
 <meta property="og:url" content="https://enekodevs.com/en/">
-<meta property="og:title" content="enekodevs — Eneko Navarrete, custom technical web apps">
-<meta property="og:description" content="enekodevs — I design and build custom web applications —calculators, configurators, 3D— and ship them to production: tested, deployed, with auditable code.">
+<meta property="og:title" content="enekodevs — Websites for small business · Eneko Navarrete">
+<meta property="og:description" content="Websites for small businesses at €590, VAT included, with the price fixed in writing. Custom calculators and 3D configurators too. Eneko Navarrete, web developer near Barcelona, Spain.">
 <meta property="og:image" content="https://enekodevs.com/brand/enekodevs-open-graph-1200x630.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,8 +23,8 @@
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="ca_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="enekodevs — Eneko Navarrete, custom technical web apps">
-<meta name="twitter:description" content="enekodevs — Custom technical web applications: calculators, configurators and 3D in production.">
+<meta name="twitter:title" content="enekodevs — Websites for small business · Eneko Navarrete">
+<meta name="twitter:description" content="Websites for small businesses at €590, VAT included, with the price fixed in writing. Custom calculators and 3D configurators too. Eneko Navarrete, web developer near Barcelona, Spain.">
 <meta name="twitter:image" content="https://enekodevs.com/brand/enekodevs-open-graph-1200x630.png">
 <meta name="twitter:image:alt" content="enekodevs — Aplicaciones web técnicas a medida">
 <script type="application/ld+json">
@@ -681,6 +681,31 @@
   .foot-sectors a:hover{color:var(--amber);text-decoration-color:currentColor}
   .foot .n{color:#fff;font-family:'Archivo',sans-serif;font-weight:700}
 
+  /* ---------- LA WEB DE TU NEGOCIO (precio, ejemplos, pasos y dudas) ---------- */
+  .wn{background:var(--paper)}
+  .wn ul,.wn ol{list-style:none;margin:0;padding:0}
+  .wn h3{font-family:'Archivo',sans-serif;font-weight:800;font-size:1.45rem;letter-spacing:-.02em;margin:clamp(56px,8vh,84px) 0 20px}
+  .wn-top{display:grid;gap:28px;margin-top:32px}
+  .wn-li li{padding:13px 0;border-top:1px solid var(--line);font-size:1.08rem;line-height:1.5;color:var(--ink)}
+  .wn-li li:last-child{border-bottom:1px solid var(--line)}
+  .wn-desp p{color:var(--ink-2);line-height:1.6;max-width:52ch;margin:0 0 22px}
+  .wn-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}
+  .wn-a{display:inline-block;padding:10px 0;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--amber);text-underline-offset:4px}
+  .wn-ej,.wn-pa{display:grid;gap:28px}
+  .wn-ej a{display:block;color:inherit}
+  .wn-ej img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+  .wn-ej b,.wn-pa b{display:block;font-family:'Archivo',sans-serif;font-weight:700;font-size:1.12rem;margin:14px 0 4px}
+  .wn-ej b small{font-family:'IBM Plex Mono',monospace;font-weight:400;font-size:.74rem;color:var(--ink-2);margin-left:8px}
+  .wn-ej p,.wn-pa p{margin:0;color:var(--ink-2);line-height:1.55}
+  .wn-pa{counter-reset:p}
+  .wn-pa li{counter-increment:p;border-top:2px solid var(--ink);padding-top:2px}
+  .wn-pa b::before{content:counter(p) ". "}
+  .wn details{border-top:1px solid var(--line)}
+  .wn details:last-of-type{border-bottom:1px solid var(--line)}
+  .wn summary{cursor:pointer;padding:16px 0;font-weight:600;font-size:1.05rem}
+  .wn details p{margin:0;padding:0 0 18px;max-width:62ch;color:var(--ink-2);line-height:1.6}
+  .wn :focus-visible{outline:2.5px solid var(--cobalt);outline-offset:3px}
+  @media(min-width:760px){.wn-top{grid-template-columns:1.1fr .9fr;gap:56px}.wn-ej,.wn-pa{grid-template-columns:repeat(3,1fr)}}
   /* ---------- HERO CTA ---------- */
   .hero-cta{display:flex;flex-wrap:nowrap;gap:12px;margin-top:20px;flex-basis:100%}
   @media(max-width:520px){.hero-cta{flex-wrap:wrap}}
@@ -833,6 +858,35 @@ html.lenis,html.lenis body{height:auto}
   </div>
 </section>
 
+
+<!-- LA WEB DE TU NEGOCIO · texto fijo por idioma, sin diccionario: cada idioma tiene su página -->
+<section class="wn pad" id="web">
+  <div class="wrap">
+    <span class="eyebrow">Your business website</span>
+    <h2 class="kicker-h2">What you get <em>for €590.</em></h2>
+    <div class="wn-top">
+      <ul class="wn-li"><li>A site made for your business that reads well on a phone.</li><li>The copy: I ask what I need to know and write it myself.</li><li>The domain, in your name from day one.</li><li>The site is yours once you pay for it, with no lock-in.</li></ul>
+      <div class="wn-desp">
+        <p>After that I host it and look after it for €9 a month, or you take it and host it wherever you like. If you’d rather pay in instalments, it’s €105 to start and 24 payments of €29.</p>
+        <div class="wn-cta"><a class="btn" href="https://wa.me/34617575495?text=Hi%20Eneko%2C%20I%20have%20a%20business%20and%20I%27d%20like%20a%20website.%20Here%27s%20what%20I%20do%3A%20" target="_blank" rel="noopener">Message me on WhatsApp</a><a class="wn-a" href="/en/small-business/">See all prices</a></div>
+      </div>
+    </div>
+    <h3>Some examples</h3>
+    <ul class="wn-ej">
+      <li><a href="/en/trabajo"><img src="/screenshots/cal-niu-poster.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><b>Cal Niu<small>Live</small></b><p>The site of a rural project near Barcelona that I take part in: five languages and an events calendar.</p></a></li>
+      <li><a href="/demos/cupo/"><img src="/screenshots/cupo-poster.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><b>Cupo<small>Demo</small></b><p>Online booking with your own hours and rules. You can try a booking.</p></a></li>
+      <li><a href="https://bloque-norte.framer.website/" target="_blank" rel="noopener"><img src="/screenshots/bloque-norte-poster.webp" width="1280" height="720" loading="lazy" decoding="async" alt=""><b>Bloque Norte<small>Demo</small></b><p>The site of a made-up climbing gym, editable without touching code.</p></a></li>
+    </ul>
+    <a class="wn-a" style="margin-top:18px" href="/en/trabajo">See all my work</a>
+    <h3>How it works</h3>
+    <ol class="wn-pa"><li><b>You write to me</b><p>What you do, where, and your current site if you have one.</p></li><li><b>I give you a price</b><p>Fixed and in writing, in under 48 hours. If it doesn’t suit you, you owe nothing.</p></li><li><b>I build it</b><p>You review it, tell me what to change and, once you approve it, it goes live.</p></li></ol>
+    <h3>Before you write</h3>
+    <details><summary>I already have a site. Can you fix it?</summary><p>Send me the address. I'll look at it and tell you whether it's worth fixing or better to start again.</p></details>
+    <details><summary>Can I change the text and photos myself?</summary><p>Yes, with the version that has its own panel: €1,190. With the €590 one, you ask me for changes.</p></details>
+    <details><summary>Can it be in two languages?</summary><p>Yes. A second language costs €50, once.</p></details>
+    <details><summary>Do we have to meet?</summary><p>No. We can sort everything out by WhatsApp, email, phone or video call.</p></details>
+  </div>
+</section>
 
 <!-- BUILD (domo que se ensambla con el scroll) -->
 <section class="build" id="build" data-nav="dark">
@@ -1325,7 +1379,7 @@ html.lenis,html.lenis body{height:auto}
 (function(){
   var I18N={
    es:{
-    "ptitle":"enekodevs — Eneko Navarrete, apps web técnicas a medida",
+    "ptitle":"enekodevs — Páginas web para negocios · Eneko Navarrete",
     "nav.home":"Inicio","nav.work":"Trabajo","nav.services":"Servicios","nav.caso":"Caso DomesLab","nav.about":"Sobre mí","nav.contact":"Contacto","nav.cta":"Hablemos","nav.theme":"Cambiar entre tema claro y oscuro",
     "hero.l1":"Páginas web","hero.l2":"para tu","hero.l3":"negocio.",
     "hero.eyebrow":"Berguedà, Bages y toda España",
@@ -1343,7 +1397,7 @@ html.lenis,html.lenis body{height:auto}
     "cta.eyebrow":"Siguiente paso","cta.title":"Cuéntame <em>qué haces.</em>","cta.lead":"Dime qué negocio tienes y qué necesitas. En menos de 48 horas te contesto con un precio cerrado, o te digo si no puedo ayudarte.","cta.form":"Prefiero rellenar un formulario","cta.btn":"Escríbeme por WhatsApp"
    },
    ca:{
-    "ptitle":"enekodevs — Eneko Navarrete, apps web tècniques a mida",
+    "ptitle":"enekodevs — Pàgines web per a negocis · Eneko Navarrete",
     "nav.home":"Inici","nav.work":"Feina","nav.services":"Serveis","nav.caso":"Cas DomesLab","nav.about":"Sobre mi","nav.contact":"Contacte","nav.cta":"Parlem-ne","nav.theme":"Canviar entre tema clar i fosc",
     "hero.l1":"Pàgines web","hero.l2":"per al teu","hero.l3":"negoci.",
     "hero.eyebrow":"Berguedà, Bages i tot Espanya",
@@ -1361,7 +1415,7 @@ html.lenis,html.lenis body{height:auto}
     "cta.eyebrow":"Següent pas","cta.title":"Explica'm <em>què fas.</em>","cta.lead":"Digues-me quin negoci tens i què necessites. En menys de 48 hores et contesto amb un preu tancat, o et dic si no et puc ajudar.","cta.form":"Prefereixo omplir un formulari","cta.btn":"Escriu-me per WhatsApp"
    },
    en:{
-    "ptitle":"enekodevs — Eneko Navarrete, custom technical web apps",
+    "ptitle":"enekodevs — Websites for small business · Eneko Navarrete",
     "nav.home":"Home","nav.work":"Work","nav.services":"Services","nav.caso":"DomesLab case","nav.about":"About","nav.contact":"Contact","nav.cta":"Let's talk","nav.theme":"Toggle light / dark theme",
     "hero.l1":"Websites","hero.l2":"for small","hero.l3":"business.",
     "hero.eyebrow":"Based in Spain · working remotely",

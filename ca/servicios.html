@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title data-i18n-title="ptitle">Serveis i procés — Eneko Navarrete</title>
-<meta name="description" content="Programari tècnic a mida: càlcul, configuradors, 3D, dashboards i PWA. I un procés clar, explicat fase a fase.">
+<title data-i18n-title="ptitle">Serveis: pàgines web i eines a mida — Eneko Navarrete</title>
+<meta name="description" content="Pàgines web per a negocis des de 590 €, IVA inclòs. I eines a mida: calculadores, pressupostos, configuradors 3D i taulers.">
 <link rel="canonical" href="https://enekodevs.com/ca/servicios">
 <link rel="alternate" hreflang="es" href="https://enekodevs.com/servicios">
 <link rel="alternate" hreflang="ca" href="https://enekodevs.com/ca/servicios">
@@ -13,8 +13,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Eneko Navarrete">
 <meta property="og:url" content="https://enekodevs.com/ca/servicios">
-<meta property="og:title" content="Serveis i procés — Eneko Navarrete">
-<meta property="og:description" content="Programari tècnic a mida: càlcul, configuradors, 3D, dashboards i PWA. I un procés clar, explicat fase a fase.">
+<meta property="og:title" content="Serveis: pàgines web i eines a mida — Eneko Navarrete">
+<meta property="og:description" content="Pàgines web per a negocis des de 590 €, IVA inclòs. I eines a mida: calculadores, pressupostos, configuradors 3D i taulers.">
 <meta property="og:image" content="https://enekodevs.com/brand/enekodevs-open-graph-1200x630.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,8 +23,8 @@
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Serveis i procés — Eneko Navarrete">
-<meta name="twitter:description" content="Programari tècnic a mida i un procés clar, explicat fase a fase.">
+<meta name="twitter:title" content="Serveis: pàgines web i eines a mida — Eneko Navarrete">
+<meta name="twitter:description" content="Pàgines web per a negocis des de 590 €, IVA inclòs. I eines a mida: calculadores, pressupostos, configuradors 3D i taulers.">
 <meta name="twitter:image" content="https://enekodevs.com/brand/enekodevs-open-graph-1200x630.png">
 <meta name="twitter:image:alt" content="enekodevs — Aplicaciones web técnicas a medida">
 <script type="application/ld+json">
@@ -168,6 +168,16 @@
   .hero .lead{max-width:46ch;font-size:clamp(1.05rem,1.7vw,1.32rem);color:var(--ink-2);font-weight:500;margin-top:26px}
 
   section{position:relative}.pad{padding:clamp(64px,11vh,110px) 0}
+  @media(max-width:360px){.hero h1{font-size:2.15rem}}
+  .tw{list-style:none;margin:32px 0 0;padding:0}
+  .tw li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:18px 0;border-top:1px solid var(--line)}
+  .tw li:last-child{border-bottom:1px solid var(--line)}
+  .tw b,.tw strong{font-family:'Archivo',sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:-.02em}
+  .tw strong{white-space:nowrap}
+  .tw p{grid-column:1/-1;margin:0;color:var(--ink-2);line-height:1.55}
+  .tw-pie{color:var(--ink-2);max-width:60ch;line-height:1.55;margin:18px 0 22px}
+  .tw-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}
+  .tw-cta a+a{padding:10px 0;font-weight:600;text-decoration:underline;text-decoration-color:var(--amber);text-underline-offset:4px}
   .kicker-h2{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(2rem,5vw,3.4rem);text-transform:uppercase;letter-spacing:-.035em;max-width:22ch;margin:.34em 0 0}
   .kicker-h2 em{font-style:normal;color:var(--cobalt)}
   .lead-2{max-width:60ch;margin-top:20px;color:var(--ink-2)}
@@ -349,24 +359,34 @@
 <!-- HERO-LITE -->
 <section class="hero" id="top">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="hero.eyebrow">Serveis · Procés</span>
-    <h1 data-i18n-html="hero.title">Programari tècnic<br>que s'utilitza de debò.</h1>
-    <p class="lead sweep" data-i18n="hero.lead">Lògica densa, dades persistents, interfícies precises i entregables que el client es pot endur al món físic. I un procés clar, explicat pas a pas.</p>
+    <span class="eyebrow" data-i18n="hero.eyebrow">Serveis</span>
+    <h1 data-i18n-html="hero.title">Pàgines web i<br>eines a mida.</h1>
+    <p class="lead sweep" data-i18n="hero.lead">La web del teu negoci, amb el preu tancat. I quan una web no és prou, calculadores, pressupostos i configuradors fets per al teu cas.</p>
+  </div>
+</section>
+
+<!-- LA WEB DE TU NEGOCIO · precios de negocios/precios -->
+<section class="pad" id="web" style="padding-bottom:0">
+  <div class="wrap">
+    <h2 class="kicker-h2" style="margin-top:0">La web del teu negoci</h2>
+    <ul class="tw"><li><b>Web sencera</b><strong>590 €</strong><p>La pagues un cop i és teva des del primer dia.</p></li><li><b>A terminis</b><strong>29 €/mes</strong><p>105 € per començar i 24 quotes. Allotjament i cura inclosos.</p></li><li><b>Amb tauler propi</b><strong>1.190 €</strong><p>Canvies tu els textos, els preus i les fotos.</p></li><li><b>Reserves per internet</b><strong>15 €/mes</strong><p>Agenda, confirmacions i recordatoris.</p></li></ul>
+    <p class="tw-pie">IVA inclòs. Les reserves necessiten a més el manteniment: va dins de la web a terminis, o són 9 €/mes si la vas pagar d’un cop.</p>
+    <div class="tw-cta"><a class="btn" href="https://wa.me/34617575495?text=Hola%20Eneko%2C%20tinc%20un%20negoci%20i%20vull%20una%20web.%20T%27explico%3A%20" target="_blank" rel="noopener">Escriu-me per WhatsApp</a><a href="/ca/negocis/">Veure tots els preus</a></div>
   </div>
 </section>
 
 <!-- SERVICIOS -->
 <section class="servicios pad" id="servicios">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="serv.eyebrow">Què construeixo</span>
+    <span class="eyebrow" data-i18n="serv.eyebrow">Eines a mida</span>
     <h2 class="kicker-h2 sweep" data-i18n-html="serv.title">Productes, no <em>plantilles.</em></h2>
     <div class="cards">
       <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-calculation.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.1.t">Aplicacions de càlcul</h3><p data-i18n="serv.1.p">Calculadores d'enginyeria, costos, dimensionament o energia. Motor matemàtic provat i resultats en temps real.</p></article>
       <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-quoting.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.2.t">Eines de pressupost</h3><p data-i18n="serv.2.p">Cotitzadors amb tarifes, descomptes, IVA i exportació a PDF/XLSX. El teu comercial tanca venda des del mòbil.</p></article>
       <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-configurator.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.3.t">Configuradors de producte</h3><p data-i18n="serv.3.p">El client tria mides, materials i acabats; l'app calcula el preu i envia la comanda a l'ERP o per email.</p></article>
       <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-3d-viewer.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.4.t">Visualitzadors 3D tècnics</h3><p data-i18n="serv.4.p">Models paramètrics al navegador amb Three.js: rotació, capes, mesuraments i exportació a OBJ/DXF.</p></article>
-      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-dashboard.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.5.t">Dashboards i back-office</h3><p data-i18n="serv.5.p">Panells d'operació: usuaris, mètriques, facturació, auth amb OAuth, plans i permisos. Supabase + RLS des del primer dia.</p></article>
-      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-pwa.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.6.t">PWA + desplegament continu</h3><p data-i18n="serv.6.p">Apps instal·lables, mode offline, desplegament automàtic a Cloudflare o Vercel, domini propi i SEO tècnic cuidat.</p></article>
+      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-dashboard.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.5.t">Taulers per al teu equip</h3><p data-i18n="serv.5.p">Usuaris, xifres, factures i permisos en un sol lloc, cadascú amb el seu accés.</p></article>
+      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-pwa.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.6.t">Aplicació al mòbil</h3><p data-i18n="serv.6.p">S'instal·la com una app, funciona sense connexió i té el teu propi domini.</p></article>
     </div>
     <p class="serv-framer reveal" data-i18n-html="serv.framer">Prefereixes una web que el teu equip editi sense tocar codi? També la faig amb <strong>Framer</strong>: amb el seu CMS perquè actualitzis tu els continguts i, on cal, peces a mida en codi (3D, efectes). Un exemple: <a href="https://bloque-norte.framer.website/" target="_blank" rel="noopener">Bloque Norte →</a></p>
   </div>
@@ -471,7 +491,7 @@
       <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">04</span><span class="faq-main"><span class="faq-stat">100% teu</span><h3 data-i18n="qa.4.q">De qui és el codi quan acabem?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.4.a">Teu, des del primer dia. El codi viu al teu repositori de GitHub durant tot el projecte. En tancar reps un handover tècnic amb runbook i mètriques connectades, així que pots auditar-lo, ampliar-lo amb una altra persona o mantenir-lo tu mateix, sense dependre de mi.</p></div></details>
       <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">05</span><span class="faq-main"><span class="faq-stat">Tu tries</span><h3 data-i18n="qa.5.q">Què passa després de llançar?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.5.a">Tu tries: un pla de manteniment mensual (hosting al dia, còpies i canvis), evolutius per hores, o t'endús el codi i operes sol. No hi ha permanència obligatòria. L'objectiu és que l'eina segueixi funcionant, la mantingui qui la mantingui.</p></div></details>
       <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">06</span><span class="faq-main"><span class="faq-stat words">Lògica pròpia</span><h3 data-i18n="qa.6.q">En què es diferencia això d'una plantilla o un no-code?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.6.a">Una plantilla et dóna una forma; jo resolc la teva lògica concreta: el càlcul, les regles de negoci, les exportacions i la integració amb el teu ERP o el teu email. Separo aquesta lògica de la resta per poder ampliar-la o mantenir-la sense refer el producte sencer.</p></div></details>
-      <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">07</span><span class="faq-main"><span class="faq-stat">24–48 h</span><h3 data-i18n="qa.7.q">Quant costa i com es paga?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.7.a">Cada eina és diferent, així que no hi ha tarifa de catàleg: et passo un pressupost tancat, amb l'abast per escrit, en 24–48 hores des de la primera conversa. És pagament únic pel projecte, sense quotes mensuals obligatòries ni llicències que pugin cada any; el manteniment, si el vols, va a part i el decideixes tu.</p></div></details>
+      <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">07</span><span class="faq-main"><span class="faq-stat">24–48 h</span><h3 data-i18n="qa.7.q">Quant costa i com es paga?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.7.a">Una web, 590 € pagats d'un sol cop, amb l'IVA inclòs. Les eines són diferents en cada cas, així que et passo un pressupost tancat, amb l'abast per escrit, en 24–48 hores des de la primera conversa. Sense quotes mensuals obligatòries; el manteniment, si el vols, va a part i el decideixes tu.</p></div></details>
     </div>
   </div>
 </section>
@@ -480,9 +500,9 @@
 <section class="contacto" id="contacto">
   <div class="inner">
     <span class="eyebrow" data-i18n="cta.eyebrow">Següent pas</span>
-    <h2 class="sweep" data-i18n-html="cta.title">Construïm la teva <em>eina.</em></h2>
-    <p data-i18n="cta.lead">Explica'm què necessita el teu equip o els teus clients. En menys de 48 hores et responc amb un diagnòstic, una estimació d'abast i la següent decisió.</p>
-    <a href="/ca/contacto" class="btn"><span data-i18n="cta.btn">Comença el teu projecte</span>
+    <h2 class="sweep" data-i18n-html="cta.title">Explica'm <em>què fas.</em></h2>
+    <p data-i18n="cta.lead">Digues-me quin negoci tens i què necessites. En menys de 48 hores et contesto amb un preu tancat, o et dic si no et puc ajudar.</p>
+    <a href="/ca/contacto" class="btn"><span data-i18n="cta.btn">Demana'm preu</span>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
@@ -574,18 +594,18 @@
 (function(){
   var I18N={
    es:{
-    "ptitle":"Servicios y proceso — Eneko Navarrete",
+    "ptitle":"Servicios: páginas web y herramientas a medida — Eneko Navarrete",
     "nav.home":"Inicio","nav.work":"Trabajo","nav.services":"Servicios","nav.caso":"Caso DomesLab","nav.about":"Sobre mí","nav.contact":"Contacto","nav.cta":"Hablemos","nav.theme":"Cambiar entre tema claro y oscuro",
-    "hero.eyebrow":"Servicios · Proceso","hero.title":"Software técnico<br>que se usa de verdad.",
-    "hero.lead":"Lógica densa, datos persistentes, interfaces precisas y entregables que el cliente puede llevarse al mundo físico. Y un proceso claro, contado paso a paso.",
-    "serv.eyebrow":"Qué construyo","serv.title":"Productos, no <em>plantillas.</em>",
+    "hero.eyebrow":"Servicios","hero.title":"Páginas web y<br>herramientas a medida.",
+    "hero.lead":"La web de tu negocio, con el precio cerrado. Y cuando una web no basta, calculadoras, presupuestos y configuradores hechos para tu caso.",
+    "serv.eyebrow":"Herramientas a medida","serv.title":"Productos, no <em>plantillas.</em>",
     "serv.1.t":"Aplicaciones de cálculo","serv.1.p":"Calculadoras de ingeniería, costes, dimensionado o energía. Motor matemático testeado y resultados en tiempo real.",
     "serv.2.t":"Herramientas de presupuesto","serv.2.p":"Cotizadores con tarifas, descuentos, IVA y exportación a PDF/XLSX. Tu comercial cierra venta desde el móvil.",
     "serv.3.t":"Configuradores de producto","serv.3.p":"El cliente elige medidas, materiales y acabados; la app calcula precio y envía el pedido al ERP o por email.",
     "serv.4.t":"Visualizadores 3D técnicos","serv.4.p":"Modelos paramétricos en navegador con Three.js: rotación, capas, mediciones y exportación a OBJ/DXF.",
-    "serv.5.t":"Dashboards y back-office","serv.5.p":"Paneles de operación: usuarios, métricas, facturación, auth con OAuth, planes y permisos. Supabase + RLS desde el día uno.",
+    "serv.5.t":"Paneles para tu equipo","serv.5.p":"Usuarios, cifras, facturas y permisos en un solo sitio, cada uno con su acceso.",
     "serv.framer":"¿Prefieres una web que tu equipo edite sin tocar código? También la hago en <strong>Framer</strong>: con su CMS para que actualices tú los contenidos y, donde hace falta, piezas a medida en código (3D, efectos). Un ejemplo: <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte →</a>",
-    "serv.6.t":"PWA + despliegue continuo","serv.6.p":"Apps instalables, modo offline, despliegue automático en Cloudflare o Vercel, dominio propio y SEO técnico cuidado.",
+    "serv.6.t":"Aplicación en el móvil","serv.6.p":"Se instala como una app, funciona sin conexión y tiene tu propio dominio.",
     "proc.eyebrow":"Cómo trabajo","proc.title":"Un ritmo semanal, <em>demos cada viernes.</em>","proc.lead":"Sin agencias por medio. Sin meses de silencio. Cada semana hay algo que tocar y una decisión por tomar.","proc.deliv":"Entregable",
     "proc.p1.fase":"Fase 01","proc.p1.time":"30–45 min","proc.p1.t":"Conversación inicial","proc.p1.p":"Me cuentas el problema y lo que has probado. Salimos con un mini-diagnóstico por escrito y una primera estimación de alcance.","proc.p1.deliv":"Documento de una página con objetivo, riesgos y siguiente paso.",
     "proc.p2.fase":"Fase 02","proc.p2.time":"3–5 días","proc.p2.t":"Spec corta y propuesta","proc.p2.p":"Convierto la conversación en un documento técnico breve: qué se construye, qué no, cómo se mide el éxito, en cuántas iteraciones y a qué precio.","proc.p2.deliv":"Spec + presupuesto cerrado por fases.","proc.p2.pf":"Convierto la conversación en un documento técnico breve: qué se construye, qué no, cómo se mide el éxito y a qué precio.",
@@ -604,22 +624,22 @@
     "qa.4.q":"¿De quién es el código cuando terminamos?","qa.4.a":"Tuyo, desde el primer día. El código vive en tu repositorio de GitHub durante todo el proyecto. Al cerrar recibes un handover técnico con runbook y métricas conectadas, así que puedes auditarlo, ampliarlo con otra persona o mantenerlo tú mismo, sin depender de mí.",
     "qa.5.q":"¿Qué pasa después de lanzar?","qa.5.a":"Tú eliges: un plan de mantenimiento mensual (hosting al día, copias y cambios), evolutivos por horas, o te llevas el código y operas solo. No hay permanencia obligatoria. El objetivo es que la herramienta siga funcionando, la mantenga quien la mantenga.",
     "qa.6.q":"¿En qué se diferencia esto de una plantilla o un no-code?","qa.6.a":"Una plantilla te da una forma; yo resuelvo tu lógica concreta: el cálculo, las reglas de negocio, las exportaciones y la integración con tu ERP o tu email. Separo esa lógica del resto para poder ampliarla o mantenerla sin rehacer el producto entero.",
-    "qa.7.q":"¿Cuánto cuesta y cómo se paga?","qa.7.a":"Cada herramienta es distinta, así que no hay tarifa de catálogo: te paso un presupuesto cerrado, con el alcance por escrito, en 24–48 horas desde nuestra primera conversación. Es pago único por el proyecto, sin cuotas mensuales obligatorias ni licencias que suban cada año; el mantenimiento, si lo quieres, va aparte y lo decides tú.",
-    "cta.eyebrow":"Siguiente paso","cta.title":"Construyamos tu <em>herramienta.</em>","cta.lead":"Cuéntame qué necesita tu equipo o tus clientes. En menos de 48 horas te respondo con un diagnóstico, una estimación de alcance y la siguiente decisión.","cta.btn":"Empieza tu proyecto"
+    "qa.7.q":"¿Cuánto cuesta y cómo se paga?","qa.7.a":"Una web, 590 € pagados de una vez, con el IVA incluido. Las herramientas son distintas en cada caso, así que te paso un presupuesto cerrado, con el alcance por escrito, en 24–48 horas desde nuestra primera conversación. Sin cuotas mensuales obligatorias; el mantenimiento, si lo quieres, va aparte y lo decides tú.",
+    "cta.eyebrow":"Siguiente paso","cta.title":"Cuéntame <em>qué haces.</em>","cta.lead":"Dime qué negocio tienes y qué necesitas. En menos de 48 horas te contesto con un precio cerrado, o te digo si no puedo ayudarte.","cta.btn":"Pídeme precio"
    },
    ca:{
-    "ptitle":"Serveis i procés — Eneko Navarrete",
+    "ptitle":"Serveis: pàgines web i eines a mida — Eneko Navarrete",
     "nav.home":"Inici","nav.work":"Feina","nav.services":"Serveis","nav.caso":"Cas DomesLab","nav.about":"Sobre mi","nav.contact":"Contacte","nav.cta":"Parlem-ne","nav.theme":"Canviar entre tema clar i fosc",
-    "hero.eyebrow":"Serveis · Procés","hero.title":"Programari tècnic<br>que s'utilitza de debò.",
-    "hero.lead":"Lògica densa, dades persistents, interfícies precises i entregables que el client es pot endur al món físic. I un procés clar, explicat pas a pas.",
-    "serv.eyebrow":"Què construeixo","serv.title":"Productes, no <em>plantilles.</em>",
+    "hero.eyebrow":"Serveis","hero.title":"Pàgines web i<br>eines a mida.",
+    "hero.lead":"La web del teu negoci, amb el preu tancat. I quan una web no és prou, calculadores, pressupostos i configuradors fets per al teu cas.",
+    "serv.eyebrow":"Eines a mida","serv.title":"Productes, no <em>plantilles.</em>",
     "serv.1.t":"Aplicacions de càlcul","serv.1.p":"Calculadores d'enginyeria, costos, dimensionament o energia. Motor matemàtic provat i resultats en temps real.",
     "serv.2.t":"Eines de pressupost","serv.2.p":"Cotitzadors amb tarifes, descomptes, IVA i exportació a PDF/XLSX. El teu comercial tanca venda des del mòbil.",
     "serv.3.t":"Configuradors de producte","serv.3.p":"El client tria mides, materials i acabats; l'app calcula el preu i envia la comanda a l'ERP o per email.",
     "serv.4.t":"Visualitzadors 3D tècnics","serv.4.p":"Models paramètrics al navegador amb Three.js: rotació, capes, mesuraments i exportació a OBJ/DXF.",
-    "serv.5.t":"Dashboards i back-office","serv.5.p":"Panells d'operació: usuaris, mètriques, facturació, auth amb OAuth, plans i permisos. Supabase + RLS des del primer dia.",
+    "serv.5.t":"Taulers per al teu equip","serv.5.p":"Usuaris, xifres, factures i permisos en un sol lloc, cadascú amb el seu accés.",
     "serv.framer":"Prefereixes una web que el teu equip editi sense tocar codi? També la faig amb <strong>Framer</strong>: amb el seu CMS perquè actualitzis tu els continguts i, on cal, peces a mida en codi (3D, efectes). Un exemple: <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte →</a>",
-    "serv.6.t":"PWA + desplegament continu","serv.6.p":"Apps instal·lables, mode offline, desplegament automàtic a Cloudflare o Vercel, domini propi i SEO tècnic cuidat.",
+    "serv.6.t":"Aplicació al mòbil","serv.6.p":"S'instal·la com una app, funciona sense connexió i té el teu propi domini.",
     "proc.eyebrow":"Com treballo","proc.title":"Un ritme setmanal, <em>demos cada divendres.</em>","proc.lead":"Sense agències pel mig. Sense mesos de silenci. Cada setmana hi ha alguna cosa per tocar i una decisió per prendre.","proc.deliv":"Entregable",
     "proc.p1.fase":"Fase 01","proc.p1.time":"30–45 min","proc.p1.t":"Conversa inicial","proc.p1.p":"M'expliques el problema i el que has provat. En sortim amb un mini-diagnòstic per escrit i una primera estimació d'abast.","proc.p1.deliv":"Document d'una pàgina amb objectiu, riscos i següent pas.",
     "proc.p2.fase":"Fase 02","proc.p2.time":"3–5 dies","proc.p2.t":"Spec curta i proposta","proc.p2.p":"Converteixo la conversa en un document tècnic breu: què es construeix, què no, com es mesura l'èxit, en quantes iteracions i a quin preu.","proc.p2.deliv":"Spec + pressupost tancat per fases.","proc.p2.pf":"Converteixo la conversa en un document tècnic breu: què es construeix, què no, com es mesura l'èxit i a quin preu.",
@@ -638,22 +658,22 @@
     "qa.4.q":"De qui és el codi quan acabem?","qa.4.a":"Teu, des del primer dia. El codi viu al teu repositori de GitHub durant tot el projecte. En tancar reps un handover tècnic amb runbook i mètriques connectades, així que pots auditar-lo, ampliar-lo amb una altra persona o mantenir-lo tu mateix, sense dependre de mi.",
     "qa.5.q":"Què passa després de llançar?","qa.5.a":"Tu tries: un pla de manteniment mensual (hosting al dia, còpies i canvis), evolutius per hores, o t'endús el codi i operes sol. No hi ha permanència obligatòria. L'objectiu és que l'eina segueixi funcionant, la mantingui qui la mantingui.",
     "qa.6.q":"En què es diferencia això d'una plantilla o un no-code?","qa.6.a":"Una plantilla et dóna una forma; jo resolc la teva lògica concreta: el càlcul, les regles de negoci, les exportacions i la integració amb el teu ERP o el teu email. Separo aquesta lògica de la resta per poder ampliar-la o mantenir-la sense refer el producte sencer.",
-    "qa.7.q":"Quant costa i com es paga?","qa.7.a":"Cada eina és diferent, així que no hi ha tarifa de catàleg: et passo un pressupost tancat, amb l'abast per escrit, en 24–48 hores des de la primera conversa. És pagament únic pel projecte, sense quotes mensuals obligatòries ni llicències que pugin cada any; el manteniment, si el vols, va a part i el decideixes tu.",
-    "cta.eyebrow":"Següent pas","cta.title":"Construïm la teva <em>eina.</em>","cta.lead":"Explica'm què necessita el teu equip o els teus clients. En menys de 48 hores et responc amb un diagnòstic, una estimació d'abast i la següent decisió.","cta.btn":"Comença el teu projecte"
+    "qa.7.q":"Quant costa i com es paga?","qa.7.a":"Una web, 590 € pagats d'un sol cop, amb l'IVA inclòs. Les eines són diferents en cada cas, així que et passo un pressupost tancat, amb l'abast per escrit, en 24–48 hores des de la primera conversa. Sense quotes mensuals obligatòries; el manteniment, si el vols, va a part i el decideixes tu.",
+    "cta.eyebrow":"Següent pas","cta.title":"Explica'm <em>què fas.</em>","cta.lead":"Digues-me quin negoci tens i què necessites. En menys de 48 hores et contesto amb un preu tancat, o et dic si no et puc ajudar.","cta.btn":"Demana'm preu"
    },
    en:{
-    "ptitle":"Services and process — Eneko Navarrete",
+    "ptitle":"Services: websites and custom tools — Eneko Navarrete",
     "nav.home":"Home","nav.work":"Work","nav.services":"Services","nav.caso":"DomesLab case","nav.about":"About","nav.contact":"Contact","nav.cta":"Let's talk","nav.theme":"Toggle light / dark theme",
-    "hero.eyebrow":"Services · Process","hero.title":"Technical software<br>that actually gets used.",
-    "hero.lead":"Dense logic, persistent data, precise interfaces and deliverables the client can take into the physical world. And a clear process, told step by step.",
-    "serv.eyebrow":"What I build","serv.title":"Products, not <em>templates.</em>",
+    "hero.eyebrow":"Services","hero.title":"Websites and<br>custom tools.",
+    "hero.lead":"Your business website, at a fixed price. And when a website is not enough, calculators, quoting tools and configurators built for your case.",
+    "serv.eyebrow":"Custom tools","serv.title":"Products, not <em>templates.</em>",
     "serv.1.t":"Calculation apps","serv.1.p":"Engineering, cost, sizing or energy calculators. A tested math engine and real-time results.",
     "serv.2.t":"Quoting tools","serv.2.p":"Quoters with rates, discounts, VAT and export to PDF/XLSX. Your sales rep closes deals from their phone.",
     "serv.3.t":"Product configurators","serv.3.p":"The client picks sizes, materials and finishes; the app computes the price and sends the order to the ERP or by email.",
     "serv.4.t":"Technical 3D viewers","serv.4.p":"Parametric models in the browser with Three.js: rotation, layers, measurements and export to OBJ/DXF.",
-    "serv.5.t":"Dashboards and back-office","serv.5.p":"Operations panels: users, metrics, billing, OAuth auth, plans and permissions. Supabase + RLS from day one.",
+    "serv.5.t":"Dashboards for your team","serv.5.p":"Users, figures, invoices and permissions in one place, each person with their own access.",
     "serv.framer":"Prefer a website your team can edit without touching code? I also build it in <strong>Framer</strong>: with its CMS so you update the content yourself and, where needed, custom pieces in code (3D, effects). One example: <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte →</a>",
-    "serv.6.t":"PWA + continuous deployment","serv.6.p":"Installable apps, offline mode, automatic deployment on Cloudflare or Vercel, your own domain and careful technical SEO.",
+    "serv.6.t":"An app on the phone","serv.6.p":"Installs like an app, works offline and lives on your own domain.",
     "proc.eyebrow":"How I work","proc.title":"A weekly rhythm, <em>demos every Friday.</em>","proc.lead":"No agencies in between. No months of silence. Every week there's something to touch and a decision to make.","proc.deliv":"Deliverable",
     "proc.p1.fase":"Phase 01","proc.p1.time":"30–45 min","proc.p1.t":"Initial conversation","proc.p1.p":"You tell me the problem and what you've tried. We come out with a written mini-diagnosis and a first scope estimate.","proc.p1.deliv":"One-page document with goal, risks and next step.",
     "proc.p2.fase":"Phase 02","proc.p2.time":"3–5 days","proc.p2.t":"Short spec and proposal","proc.p2.p":"I turn the conversation into a brief technical document: what gets built, what doesn't, how success is measured, in how many iterations and at what price.","proc.p2.deliv":"Spec + fixed quote by phases.","proc.p2.pf":"I turn the conversation into a brief technical document: what gets built, what doesn't, how success is measured and at what price.",
@@ -672,8 +692,8 @@
     "qa.4.q":"Who owns the code when we're done?","qa.4.a":"You do, from day one. The code lives in your GitHub repository throughout the project. At the close you get a technical handover with a runbook and connected metrics, so you can audit it, extend it with someone else or maintain it yourself, without depending on me.",
     "qa.5.q":"What happens after launch?","qa.5.a":"You choose: a monthly maintenance plan (hosting kept up to date, backups and changes), enhancements by the hour, or you take the code and run it yourself. There's no mandatory lock-in. The goal is for the tool to keep working, whoever maintains it.",
     "qa.6.q":"How is this different from a template or a no-code tool?","qa.6.a":"A template gives you a shape; I solve your specific logic: the calculation, the business rules, the exports and the integration with your ERP or your email. I keep that logic separate from the rest so it can be extended or maintained without rebuilding the whole product.",
-    "qa.7.q":"How much does it cost and how do I pay?","qa.7.a":"Every tool is different, so there is no catalogue price list: you get a fixed quote, with the scope in writing, within 24–48 hours of our first conversation. It is a one-off payment for the project — no compulsory monthly fees and no licences that creep up every year; maintenance, if you want it, is separate and entirely your call.",
-    "cta.eyebrow":"Next step","cta.title":"Let's build your <em>tool.</em>","cta.lead":"Tell me what your team or your clients need. In under 48 hours I'll reply with a diagnosis, a scope estimate and the next decision.","cta.btn":"Start your project"
+    "qa.7.q":"How much does it cost and how do I pay?","qa.7.a":"A website is €590, paid once, VAT included. Every tool is different, so you get a fixed quote, with the scope in writing, within 24–48 hours of our first conversation. No compulsory monthly fees; maintenance, if you want it, is separate and entirely your call.",
+    "cta.eyebrow":"Next step","cta.title":"Tell me <em>what you do.</em>","cta.lead":"Tell me what business you run and what you need. In under 48 hours I'll reply with a fixed price, or tell you if I can't help.","cta.btn":"Ask me for a price"
    }
   };
   window.I18N=I18N;

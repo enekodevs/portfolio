@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ca" class="sin-js">
 <head>
-<script>document.documentElement.className="con-js cargando"</script>
+<script>document.documentElement.className="con-js listo"</script>
 <script>try{var _t=localStorage.getItem("eneko.theme");if(_t==="light"){document.documentElement.setAttribute("data-theme","light")}else if(_t!=="dark"&&matchMedia("(prefers-color-scheme: light)").matches){document.documentElement.setAttribute("data-theme","light")}}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -480,7 +480,7 @@ setTimeout(function(){
       <a class="accion" href="https://wa.me/34617575495?text=Hola%20Eneko%2C%20mi%20web%20es%3A%20">WhatsApp <span class="fl">→</span></a>
       <a class="accion-2" href="mailto:eneko.devs@gmail.com?subject=Mi%20web">eneko.devs@gmail.com</a>
     </div>
-    <p class="contacto-pie">Et contesto en menys de 24 h. Si prefereixes trucar: <a href="tel:+34617575495">617 575 495</a>.</p>
+    <p class="contacto-pie">Et contesto en menys de 48 h. Si prefereixes trucar: <a href="tel:+34617575495">617 575 495</a>.</p>
   </section>
 
   <!-- respaldo accesible / sin JS / impresión -->
@@ -988,9 +988,9 @@ const campo = (()=>{
 /* --- ritmo de la carga: mínimo estético + espera real --- */
 (()=>{
   const suave = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const DUR = suave ? 380 : 1750;
+  const DUR = 1; // el contenido se ve desde el principio: aquí solo arranca el campo de puntos
   const t0 = performance.now();
-  let recursosListos = false;
+  let recursosListos = true;
 
   const listo = ()=>{ recursosListos = true; };
   if(document.readyState === 'complete') listo();
