@@ -341,6 +341,9 @@
       ",#" +
       ROOT_ID +
       " *{box-sizing:border-box}" +
+      // Aun con el z-index al maximo, la burbuja seguia asomando sobre «Rechazar»:
+      // mientras el banner esta, se esconde entera.
+      "body:has(#" + ROOT_ID + ") [data-acg-tema]{display:none!important}" +
       "@keyframes eneko-consent-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}" +
       "#" +
       ROOT_ID +

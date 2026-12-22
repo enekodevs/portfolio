@@ -152,12 +152,14 @@
   .theme-toggle svg{width:16px;height:16px}
   .theme-toggle .ic-sun{display:none}.theme-toggle .ic-moon{display:block}
   [data-theme="dark"] .theme-toggle .ic-sun{display:block}[data-theme="dark"] .theme-toggle .ic-moon{display:none}
-  @media(max-width:520px){.brand .n span{display:none}.lang button{padding:5px 6px}.nav-ctl .btn{display:none}}
+  @media(max-width:520px){.brand .n span{display:none}.lang button{padding:5px 6px}.nav-ctl .btn,.theme-toggle{display:none}}
+  .wa-top{width:38px;height:38px;flex:none;border-radius:50%;background:var(--amber);color:#26202b;display:grid;place-items:center;transition:transform .2s var(--ease)}
+  .wa-top:hover{transform:translateY(-1px)}
+  .wa-top svg{width:20px;height:20px}
+  @media(max-width:520px){.wa-top{width:44px;height:44px}}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   body{font-family:'IBM Plex Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
-  body.preloading{overflow:hidden;height:100vh}
-  html.lenis body.preloading{height:100vh;overflow:hidden}
   a{color:inherit;text-decoration:none}
   h1,h2,h3{font-family:'Archivo',system-ui,sans-serif;letter-spacing:-.03em;line-height:.96;text-wrap:balance}
   .wrap{max-width:var(--ample);margin:0 auto;padding:0 var(--gut)}
@@ -171,18 +173,6 @@
   .btn svg{width:15px;height:15px;transition:transform .22s var(--ease)}.btn:hover svg{transform:translateX(3px)}
   .btn-line{background:transparent;color:var(--ink);border-color:var(--line-2)}
   .btn-line:hover{background:rgba(21,23,26,.05)}
-
-  /* ---------- PRELOADER ---------- */
-  #pre{position:fixed;inset:0;z-index:100;background:var(--plum);color:var(--d-fg);display:grid;place-items:center;transition:opacity .7s var(--ease),visibility .7s}
-  #pre.gone{opacity:0;visibility:hidden;pointer-events:none}
-  .pre-c{text-align:center}
-  .pre-logo{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:-.03em}
-  .pre-logo img{display:block;width:min(320px,72vw);height:auto;margin:0 auto}
-  .pre-logo em{font-style:normal;color:var(--amber)}
-  .pre-num{font-family:'IBM Plex Mono',monospace;font-size:.9rem;color:var(--d-fg-2);margin-top:18px;letter-spacing:.1em}
-  .pre-enter{margin-top:26px;display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:var(--plum);border:0;cursor:pointer;
-    font-family:'Archivo',sans-serif;font-weight:800;letter-spacing:.02em;padding:14px 28px;border-radius:999px;opacity:0;transform:translateY(8px);transition:.4s var(--ease)}
-  .pre-enter.show{opacity:1;transform:none}
 
   /* ---------- TOPBAR ---------- */
   /* Cabecera opaca en cuanto hay scroll: el papel del tema (o el ciruela de html.nav-dark) y un canto de 1 px
@@ -255,37 +245,32 @@
   }
   @media (prefers-reduced-motion: reduce){.hero-photo,.hero-photo-dither{animation:none!important;clip-path:none!important;transform:scale(1.04)}
     .hero h1 .ln>span{animation:none!important;transform:none!important;opacity:1!important;-webkit-text-fill-color:var(--ink);color:var(--ink)}}
-  .hero h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(3rem,11vw,9rem);letter-spacing:-.045em;line-height:.9;text-transform:uppercase;color:var(--ink)}
+  .hero h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(2.3rem,min(9.4vw,11.5vh),7.2rem);letter-spacing:-.045em;line-height:.94;text-transform:uppercase;color:var(--ink)}
   /* real text for crawlers/screen readers: contiguous "enekodevs". The .ln
      lines below are only the visual staging (per-line animation) and stay
      aria-hidden so the title isn't read out twice. */
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-  /* título: sube por líneas (fade) + brillo DIAGONAL L→D que SE QUEDA (ámbar permanente) */
-  .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
-  .hero h1 .ln > span{display:block;transform:translateY(110%);opacity:0;
+  /* título visible desde el primer pintado; en la última línea, brillo DIAGONAL L→D que SE QUEDA (ámbar permanente) */
+  .hero h1 .ln{display:block;overflow:hidden;padding:.2em 0 .1em;margin:-.2em 0 -.1em}
+  .hero h1 .ln:nth-child(-n+3) > span{background:none!important;-webkit-text-fill-color:var(--ink)!important;color:var(--ink)!important}
+  .hero h1 .ln > span{display:block;
     background:linear-gradient(118deg,var(--ink) 0%,var(--ink) 52%,var(--amber) 72%,var(--amber) 100%);
     background-size:220% 100%;background-position:0% 0;
     -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
-  body.entered .hero h1 .ln > span{animation:titleUp 2.9s var(--ease) forwards, titleShine 1.3s linear 0s forwards}
-  /* 17-ago: sin el prefijo, estas dos reglas valen (0,3,2) y la de arriba,
-     que lleva body.entered, vale (0,3,3) — ganaba el atajo animation con su
-     delay implicito de 0s y las tres lineas entraban a la vez: el escalonado
-     del hero no se llego a ver nunca. Con el mismo prefijo valen (0,4,3). */
-  body.entered .hero h1 .ln:nth-child(3) > span{animation-delay:.6s,.6s}
-  body.entered .hero h1 .ln:nth-child(4) > span{animation-delay:1.05s,1.05s}
+  body.entered .hero h1 .ln > span{animation:titleShine 1.3s linear .3s forwards}
   /* segunda línea del h1: la propuesta de valor, visible y en registro menor */
   .hero h1 .tag{margin-top:.3em;padding-bottom:.14em;margin-bottom:-.14em}
   .hero h1 .tag > span{font-family:'IBM Plex Mono',monospace;font-weight:400;
     font-size:clamp(.72rem,1.5vw,1.05rem);letter-spacing:.18em;line-height:1.3;
     background:none;-webkit-text-fill-color:var(--cobalt)!important;color:var(--cobalt)!important}
-  @keyframes titleUp{to{transform:translateY(0);opacity:1}}
   @keyframes titleShine{to{background-position:100% 0}}
-  .hero .sub{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:flex-end;margin-top:clamp(40px,8vh,90px)}
+  .hero .sub{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:flex-end;margin-top:clamp(24px,5vh,56px)}
   .hero .cue{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);display:flex;align-items:center;gap:10px}
   .hero .cue .m{width:16px;height:24px;border:1.5px solid var(--ink-3);border-radius:9px;position:relative}
   .hero .cue .m::after{content:"";position:absolute;left:50%;top:5px;width:2px;height:5px;background:var(--ink-3);border-radius:2px;transform:translateX(-50%);animation:mouse 1.6s var(--ease) infinite}
   @keyframes mouse{0%,100%{opacity:.3;transform:translate(-50%,0)}50%{opacity:1;transform:translate(-50%,5px)}}
-  .hero .lead{max-width:34ch;font-size:clamp(1.1rem,1.8vw,1.4rem);color:var(--ink-2);font-weight:500}
+  .hero .lead a{text-decoration:underline;text-decoration-color:var(--amber);text-underline-offset:3px;color:var(--ink)}
+  .hero .lead{max-width:44ch;font-size:clamp(1.1rem,1.8vw,1.4rem);color:var(--ink-2);font-weight:500}
 
   /* ---------- BUILD (pin + ensamblaje) ---------- */
   .build{position:relative;background:var(--plum);color:var(--d-fg)}
@@ -294,9 +279,6 @@
   .build .svgfall svg{width:min(70vw,480px);stroke:var(--d-fg);fill:none;stroke-width:1;opacity:.6}
   #domeBuild{display:none;position:absolute;inset:0;z-index:1;overflow:hidden;will-change:border-radius,inset}
   #domeBuild canvas{display:block;width:100%;height:100%}
-  /* PERF · Bajo el preloader (opaco y a pantalla completa) el lienzo no se compone. Sin GPU, como en PageSpeed, cada
-     fotograma del domo se leía de vuelta a la CPU y la página quedaba congelada segundos. Entrar quita .preloading. */
-  body.preloading #domeBuild{visibility:hidden}
   /* CFG · 600vh (antes 440vh): las fases 01-03 recorren los mismos 255vh de antes y la 04 gana el espacio nuevo
      para el configurador. El reparto vive en el JS del domo (Q_END). */
   body.run .build{height:600vh}
@@ -687,6 +669,7 @@
   .contacto p{color:rgba(242,240,234,.7);max-width:52ch;margin:0 auto 32px}
   .contacto .btn{background:var(--amber);color:var(--plum)}
   .contacto .eyebrow{color:var(--amber)}
+  .contacto .cta-alt{margin-top:20px}.contacto .cta-alt a{display:inline-block;padding:10px 0;color:var(--d-fg);text-decoration:underline;text-underline-offset:4px}
 
   footer{background:var(--ink);color:rgba(242,240,234,.55);border-top:1px solid rgba(242,240,234,.12)}
   .foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center;padding:30px var(--gut);max-width:var(--ample);margin:0 auto;font-family:'IBM Plex Mono',monospace;font-size:.76rem;letter-spacing:.04em}
@@ -790,7 +773,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#f2f0ea">
-<script src="/vendor/consent.js?v=20261107" defer></script>
+<script src="/vendor/consent.js?v=20261222" defer></script>
 <style>/* /vendor/lenis-1.3.27/lenis.css, en línea: era la única hoja que bloqueaba el primer pintado */
 html.lenis,html.lenis body{height:auto}
 .lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}
@@ -800,20 +783,9 @@ html.lenis,html.lenis body{height:auto}
 </style>
     <script src="https://chatbot-eneko.chatbot-eneko.workers.dev/widget.js" data-cliente="enekodevs" defer></script>
 </head>
-<body class="preloading">
+<body class="entered">
 
 <div class="scrollbar" id="scrollbar" aria-hidden="true"></div>
-
-<!-- PRELOADER -->
-<div id="pre">
-  <div class="pre-c">
-    <div class="pre-logo"><img src="/brand/enekodevs-logo-horizontal-reversed.svg" alt="enekodevs — Custom technical web applications" width="320" height="76" decoding="async"></div>
-    <div class="pre-num" id="preNum">0%</div>
-    <button class="pre-enter" id="preEnter"><span data-i18n="pre.enter">Enter</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </button>
-  </div>
-</div>
 
 <!-- TOPBAR -->
 <header>
@@ -837,6 +809,7 @@ html.lenis,html.lenis body{height:auto}
         <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
       </button>
+      <a class="wa-top" href="https://wa.me/34617575495?text=Hi%20Eneko%2C%20I%20have%20a%20business%20and%20I%27d%20like%20a%20website.%20Here%27s%20what%20I%20do%3A%20" target="_blank" rel="noopener" aria-label="Message me on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.200-.500.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.300 0-.500s-.6-1.400-.8-1.900-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 2.900 2.900 0 0 0-.9 2.200 5 5 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.7 3.100.6.5-.1 1.500-.600 1.700-1.200s.200-1.100.1-1.200-.2-.2-.5-.3z"/></svg></a>
       <a class="btn" href="/en/contacto"><span data-i18n="nav.cta">Let's talk</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
@@ -849,13 +822,12 @@ html.lenis,html.lenis body{height:auto}
   <div class="hero-photo-dither" aria-hidden="true"></div>
   <div class="hero-scrim" aria-hidden="true"></div>
   <div class="wrap">
-    <h1><span class="sr-only">enekodevs</span><span class="ln" aria-hidden="true"><span>Eneko</span></span><span class="ln" aria-hidden="true"><span>Devs.</span></span><span class="ln tag"><span data-i18n="hero.eyebrow">Custom technical web apps · Spain</span></span></h1>
+    <h1><span class="sr-only">enekodevs. </span><span class="ln"><span data-i18n="hero.l1">Websites</span></span> <span class="ln"><span data-i18n="hero.l2">for small</span></span> <span class="ln"><span data-i18n="hero.l3">business.</span></span> <span class="ln tag"><span data-i18n="hero.eyebrow">Based in Spain · working remotely</span></span></h1>
     <div class="sub">
-      <p class="lead" data-i18n-html="hero.lead">Custom calculators, configurators and 3D. Shipped <b>to production</b>, not to a demo.</p>
+      <p class="lead" data-i18n-html="hero.lead">I build it myself, start to finish: <a href="/en/small-business/"><b>€590, VAT included</b></a>, with the price fixed in writing before we start. I also make custom calculators and 3D configurators.</p>
       <div class="hero-cta">
-        <a class="btn" href="#contacto"><span data-i18n="hero.cta1">Tell me your problem</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-line" href="https://domeslab.com/" target="_blank" rel="noopener" data-i18n="hero.cta2">See DomesLab live</a>
+        <a class="btn" href="https://wa.me/34617575495?text=Hi%20Eneko%2C%20I%20have%20a%20business%20and%20I%27d%20like%20a%20website.%20Here%27s%20what%20I%20do%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.200-.500.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.300 0-.500s-.6-1.400-.8-1.900-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 2.900 2.900 0 0 0-.9 2.200 5 5 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.7 3.100.6.5-.1 1.500-.600 1.700-1.200s.200-1.100.1-1.200-.2-.2-.5-.3z"/></svg><span data-i18n="hero.cta1">Message me on WhatsApp</span></a>
+        <a class="btn btn-line" href="/en/trabajo" data-i18n="hero.cta2">See examples</a>
       </div>
     </div>
   </div>
@@ -991,11 +963,10 @@ html.lenis,html.lenis body{height:auto}
 <section class="contacto" id="contacto" data-nav="dark">
   <div class="inner">
     <span class="eyebrow" data-i18n="cta.eyebrow">Next step</span>
-    <h2 data-i18n-html="cta.title">Let's build your <em>tool.</em></h2>
-    <p data-i18n="cta.lead">Tell me what your team or your clients need. In under 48 hours I'll reply with a diagnosis, a scope estimate and the next decision.</p>
-    <a href="mailto:eneko.devs@gmail.com" class="btn"><span data-i18n="cta.btn">Start your project</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a>
+    <h2 data-i18n-html="cta.title">Tell me <em>what you do.</em></h2>
+    <p data-i18n="cta.lead">Tell me what business you run and what you need. In under 48 hours I'll reply with a fixed price, or tell you if I can't help.</p>
+    <a href="https://wa.me/34617575495?text=Hi%20Eneko%2C%20I%20have%20a%20business%20and%20I%27d%20like%20a%20website.%20Here%27s%20what%20I%20do%3A%20" target="_blank" rel="noopener" class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.200-.500.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.300 0-.500s-.6-1.400-.8-1.900-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 2.900 2.900 0 0 0-.9 2.200 5 5 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.7 3.100.6.5-.1 1.500-.600 1.700-1.200s.200-1.100.1-1.200-.2-.2-.5-.3z"/></svg><span data-i18n="cta.btn">Message me on WhatsApp</span></a>
+    <p class="cta-alt"><a href="/en/contacto#escribe" data-i18n="cta.form">I'd rather fill in a form</a></p>
   </div>
 </section>
 
@@ -1016,7 +987,7 @@ html.lenis,html.lenis body{height:auto}
 <script>
 /* R4 · Lenis (1.3.27, en /vendor, MIT): rueda con inercia en toda la página. No se crea con prefers-reduced-motion.
    El chat (el host con data-acg-tema que inyecta widget.js) queda fuera, para que su lista haga scroll propio.
-   Teclado y táctil siguen nativos. Durante el preloader está parado; lo arranca el botón Entrar. */
+   Teclado y táctil siguen nativos. */
 (function(){
   // Tampoco en pantallas táctiles: allí el scroll va nativo y Lenis solo dejaría un bucle de fotogramas sin trabajo.
   if(!window.Lenis||!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches||matchMedia("(hover:none) and (pointer:coarse)").matches) return;
@@ -1026,7 +997,6 @@ html.lenis,html.lenis body{height:auto}
       prevent:function(n){return !!(n.hasAttribute&&n.hasAttribute("data-acg-tema"));}});
   }catch(e){ return; }
   window.__lenis=lenis;
-  if(document.body.classList.contains("preloading")) lenis.stop();
   // Si el usuario activa «reducir movimiento» con la página abierta, la inercia se va sin recargar.
   var rm=matchMedia("(prefers-reduced-motion: reduce)");
   function sinMovimiento(){ if(rm.matches&&window.__lenis){ window.__lenis.destroy(); window.__lenis=null; } }
@@ -1065,14 +1035,6 @@ html.lenis,html.lenis body{height:auto}
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var bar=document.getElementById("scrollbar");
   addEventListener("scroll",function(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;if(bar)bar.style.transform="scaleX("+(m>0?h.scrollTop/m:0)+")";},{passive:true});
-  // preloader
-  var pre=document.getElementById("pre"),num=document.getElementById("preNum"),ent=document.getElementById("preEnter");
-  // R4 · Al entrar, Lenis arranca (estaba parado tras el preloader).
-  function done(){ pre.classList.add("gone"); document.body.classList.remove("preloading"); document.body.classList.add("entered"); if(window.__lenis) window.__lenis.start(); }
-  ent.addEventListener("click",done);
-  if(reduce){ num.textContent="100%"; ent.classList.add("show"); }
-  else{ var n=0; var t=setInterval(function(){ n+=Math.random()*18; if(n>=100){n=100;clearInterval(t);ent.classList.add("show");} num.textContent=Math.floor(n)+"%"; },90); }
-  setTimeout(function(){ if(!ent.classList.contains("show")){ent.classList.add("show");num.textContent="100%";} }, 4000);
   // R8 · Cabecera según el fondo: una franja de 1 px en el borde de abajo de la cabecera (lleva fondo propio en
   // todos los anchos en cuanto hay scroll) mira qué zona data-nav="dark" pasa por debajo y pone html.nav-dark.
   // Con el domo vivo la sección .build es papel: cuenta su marca .nav-card, que sigue el borde de la tarjeta.
@@ -1365,10 +1327,10 @@ html.lenis,html.lenis body{height:auto}
    es:{
     "ptitle":"enekodevs — Eneko Navarrete, apps web técnicas a medida",
     "nav.home":"Inicio","nav.work":"Trabajo","nav.services":"Servicios","nav.caso":"Caso DomesLab","nav.about":"Sobre mí","nav.contact":"Contacto","nav.cta":"Hablemos","nav.theme":"Cambiar entre tema claro y oscuro",
-    "pre.enter":"Entrar",
-    "hero.eyebrow":"Aplicaciones web técnicas a medida · España",
-    "hero.lead":"Calculadoras, configuradores y 3D a medida. En <b>producción</b>, no en demo.",
-    "hero.cta1":"Cuéntame tu problema","hero.cta2":"Ver DomesLab en vivo",
+    "hero.l1":"Páginas web","hero.l2":"para tu","hero.l3":"negocio.",
+    "hero.eyebrow":"Berguedà, Bages y toda España",
+    "hero.lead":"La hago yo, de principio a fin: <a href=\"/negocios/precios/\"><b>590 €, IVA incluido</b></a>, con el precio cerrado por escrito antes de empezar. También hago calculadoras y configuradores 3D a medida.",
+    "hero.cta1":"Escríbeme por WhatsApp","hero.cta2":"Ver ejemplos",
     "build.tag":"Caso de estudio · DomesLab","build.title":"Calculado<br>barra a barra.","build.phase":"Fase",
     "build.p1.t":"Estructura geodésica","build.p1.d":"(barras calculadas por longitud)","build.p2.t":"Nodos","build.p2.d":"(hubs de unión)","build.p3.t":"Paneles","build.p3.d":"(cerramiento de vidrio)","build.p4.t":"Configurador en vivo","build.p4.d":"(3D en tiempo real, en producción)",
     "build.ph1":"Estructura","build.ph2":"Nodos","build.ph3":"Paneles","build.ph4":"Configurador en vivo",
@@ -1378,15 +1340,15 @@ html.lenis,html.lenis body{height:auto}
     "explora.c2.n":"Servicios","explora.c2.t1":"Servicios","explora.c2.p":"Qué construyo (calculadoras, configuradores, dashboards) y cómo trabajo hasta producción.","explora.c2.go":"Ver servicios","explora.c2.alt":"Así hago una herramienta, en la pared del taller: un boceto a lápiz en papel cuadriculado, el esquema en gris, el configurador impreso y la hoja de materiales y presupuesto con el visto bueno, unidos por flechas rojas. Abajo, en el banco, un lápiz, un cúter, cinta de carrocero y una maqueta de domo de varillas.",
     "explora.c3.n":"Caso DomesLab","explora.c3.t1":"Caso","explora.c3.t2":"DomesLab","explora.c3.p":"Cómo se construye un configurador 3D de verdad: decisiones, arquitectura y lo que costó dejarlo en producción.","explora.c3.go":"Leer el caso","explora.c3.alt":"Un domo de pino a medio montar en una nave de hormigón, de noche, bajo una lámpara colgada de un cable; en el suelo esperan barras marcadas con cinta de color.",
     "explora.c4.n":"Contacto","explora.c4.t1":"Contacto","explora.c4.p":"Cuéntame tu idea y te respondo con un plan y un presupuesto orientativo, sin compromiso.","explora.c4.go":"Hablemos","explora.c4.x":"O directamente:","explora.c4.alt":"La nave a la hora azul con el portón medio abierto: dentro, a la luz cálida de una lámpara, se adivina el domo de madera, y detrás quedan las montañas.",
-    "cta.eyebrow":"Siguiente paso","cta.title":"Construyamos tu <em>herramienta.</em>","cta.lead":"Cuéntame qué necesita tu equipo o tus clientes. En menos de 48 horas te respondo con un diagnóstico, una estimación de alcance y la siguiente decisión.","cta.btn":"Empieza tu proyecto"
+    "cta.eyebrow":"Siguiente paso","cta.title":"Cuéntame <em>qué haces.</em>","cta.lead":"Dime qué negocio tienes y qué necesitas. En menos de 48 horas te contesto con un precio cerrado, o te digo si no puedo ayudarte.","cta.form":"Prefiero rellenar un formulario","cta.btn":"Escríbeme por WhatsApp"
    },
    ca:{
     "ptitle":"enekodevs — Eneko Navarrete, apps web tècniques a mida",
     "nav.home":"Inici","nav.work":"Feina","nav.services":"Serveis","nav.caso":"Cas DomesLab","nav.about":"Sobre mi","nav.contact":"Contacte","nav.cta":"Parlem-ne","nav.theme":"Canviar entre tema clar i fosc",
-    "pre.enter":"Entrar",
-    "hero.eyebrow":"Aplicacions web tècniques a mida · Espanya",
-    "hero.lead":"Calculadores, configuradors i 3D a mida. En <b>producció</b>, no en demo.",
-    "hero.cta1":"Explica'm el teu problema","hero.cta2":"Veure DomesLab en directe",
+    "hero.l1":"Pàgines web","hero.l2":"per al teu","hero.l3":"negoci.",
+    "hero.eyebrow":"Berguedà, Bages i tot Espanya",
+    "hero.lead":"La faig jo, de principi a fi: <a href=\"/ca/negocis/disseny-web-berga-bergueda/\"><b>590 €, IVA inclòs</b></a>, amb el preu tancat per escrit abans de començar. També faig calculadores i configuradors 3D a mida.",
+    "hero.cta1":"Escriu-me per WhatsApp","hero.cta2":"Veure exemples",
     "build.tag":"Cas d'estudi · DomesLab","build.title":"Calculat<br>barra a barra.","build.phase":"Fase",
     "build.p1.t":"Estructura geodèsica","build.p1.d":"(barres calculades per longitud)","build.p2.t":"Nodes","build.p2.d":"(hubs d'unió)","build.p3.t":"Panells","build.p3.d":"(tancament de vidre)","build.p4.t":"Configurador en directe","build.p4.d":"(3D en temps real, en producció)",
     "build.ph1":"Estructura","build.ph2":"Nodes","build.ph3":"Panells","build.ph4":"Configurador en directe",
@@ -1396,15 +1358,15 @@ html.lenis,html.lenis body{height:auto}
     "explora.c2.n":"Serveis","explora.c2.t1":"Serveis","explora.c2.p":"Què construeixo (calculadores, configuradors, dashboards) i com treballo fins a producció.","explora.c2.go":"Veure serveis","explora.c2.alt":"Així faig una eina, a la paret del taller: un esbós a llapis en paper quadriculat, l'esquema en gris, el configurador imprès i el full de materials i pressupost amb el vistiplau, units per fletxes vermelles. A baix, al banc, un llapis, un cúter, cinta de paper i una maqueta de cúpula de varetes.",
     "explora.c3.n":"Cas DomesLab","explora.c3.t1":"Cas","explora.c3.t2":"DomesLab","explora.c3.p":"Com es construeix un configurador 3D de debò: decisions, arquitectura i què va costar deixar-ho en producció.","explora.c3.go":"Llegir el cas","explora.c3.alt":"Una cúpula de pi a mig muntar en una nau de formigó, de nit, sota un llum penjat d'un cable; a terra esperen barres marcades amb cinta de color.",
     "explora.c4.n":"Contacte","explora.c4.t1":"Contacte","explora.c4.p":"Explica'm la teva idea i et responc amb un pla i un pressupost orientatiu, sense compromís.","explora.c4.go":"Parlem-ne","explora.c4.x":"O directament:","explora.c4.alt":"La nau a l'hora blava amb el portal mig obert: a dins, a la llum càlida d'un llum, s'endevina la cúpula de fusta, i al darrere queden les muntanyes.",
-    "cta.eyebrow":"Següent pas","cta.title":"Construïm la teva <em>eina.</em>","cta.lead":"Explica'm què necessita el teu equip o els teus clients. En menys de 48 hores et responc amb un diagnòstic, una estimació d'abast i la següent decisió.","cta.btn":"Comença el teu projecte"
+    "cta.eyebrow":"Següent pas","cta.title":"Explica'm <em>què fas.</em>","cta.lead":"Digues-me quin negoci tens i què necessites. En menys de 48 hores et contesto amb un preu tancat, o et dic si no et puc ajudar.","cta.form":"Prefereixo omplir un formulari","cta.btn":"Escriu-me per WhatsApp"
    },
    en:{
     "ptitle":"enekodevs — Eneko Navarrete, custom technical web apps",
     "nav.home":"Home","nav.work":"Work","nav.services":"Services","nav.caso":"DomesLab case","nav.about":"About","nav.contact":"Contact","nav.cta":"Let's talk","nav.theme":"Toggle light / dark theme",
-    "pre.enter":"Enter",
-    "hero.eyebrow":"Custom technical web apps · Spain",
-    "hero.lead":"Custom calculators, configurators and 3D. Shipped <b>to production</b>, not to a demo.",
-    "hero.cta1":"Tell me your problem","hero.cta2":"See DomesLab live",
+    "hero.l1":"Websites","hero.l2":"for small","hero.l3":"business.",
+    "hero.eyebrow":"Based in Spain · working remotely",
+    "hero.lead":"I build it myself, start to finish: <a href=\"/en/small-business/\"><b>€590, VAT included</b></a>, with the price fixed in writing before we start. I also make custom calculators and 3D configurators.",
+    "hero.cta1":"Message me on WhatsApp","hero.cta2":"See examples",
     "build.tag":"Case study · DomesLab","build.title":"Calculated,<br>strut by strut.","build.phase":"Phase",
     "build.p1.t":"Geodesic structure","build.p1.d":"(struts sized by length)","build.p2.t":"Nodes","build.p2.d":"(connection hubs)","build.p3.t":"Panels","build.p3.d":"(glass cladding)","build.p4.t":"Live configurator","build.p4.d":"(real-time 3D, in production)",
     "build.ph1":"Structure","build.ph2":"Nodes","build.ph3":"Panels","build.ph4":"Live configurator",
@@ -1414,7 +1376,7 @@ html.lenis,html.lenis body{height:auto}
     "explora.c2.n":"Services","explora.c2.t1":"Services","explora.c2.p":"What I build (calculators, configurators, dashboards) and how I work all the way to production.","explora.c2.go":"See services","explora.c2.alt":"How I build a tool, on the workshop wall: a pencil sketch on grid paper, the grey wireframe, the printed configurator and the materials and budget sheet with a tick, linked by red arrows. Below, on the bench, a pencil, a utility knife, masking tape and a small stick model of a dome.",
     "explora.c3.n":"DomesLab case","explora.c3.t1":"DomesLab","explora.c3.t2":"case study","explora.c3.p":"How a real 3D configurator gets built: decisions, architecture and what it took to ship it to production.","explora.c3.go":"Read the case study","explora.c3.alt":"A pine dome half built inside a concrete shed at night, under a lamp hanging from a cable; struts marked with coloured tape wait on the floor.",
     "explora.c4.n":"Contact","explora.c4.t1":"Contact","explora.c4.p":"Tell me your idea and I'll reply with a plan and a ballpark quote, no strings attached.","explora.c4.go":"Let's talk","explora.c4.x":"Or directly:","explora.c4.alt":"The shed at blue hour with the door half open: inside, in the warm lamplight, you can make out the timber dome, with the mountains behind.",
-    "cta.eyebrow":"Next step","cta.title":"Let's build your <em>tool.</em>","cta.lead":"Tell me what your team or your clients need. In under 48 hours I'll reply with a diagnosis, a scope estimate and the next decision.","cta.btn":"Start your project"
+    "cta.eyebrow":"Next step","cta.title":"Tell me <em>what you do.</em>","cta.lead":"Tell me what business you run and what you need. In under 48 hours I'll reply with a fixed price, or tell you if I can't help.","cta.form":"I'd rather fill in a form","cta.btn":"Message me on WhatsApp"
    }
   };
   window.I18N=I18N;
@@ -1538,7 +1500,7 @@ html.lenis,html.lenis body{height:auto}
    try{
     const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js');
     // PERF · El montaje se parte en tareas cortas (antes, una sola de casi un segundo con la CPU de un móvil): entre una
-    // y otra respiran el contador del preloader y el botón Entrar. Lo que se pinta no cambia.
+    // y otra respiran el contador de la portada. Lo que se pinta no cambia.
     const pausa=()=>new Promise(r=>setTimeout(r,0));
     document.body.classList.add("run");
     let W=holder.clientWidth,H=holder.clientHeight;
@@ -2181,7 +2143,7 @@ html.lenis,html.lenis body{height:auto}
     addEventListener("scroll",()=>{ prog=calcProg(); if(visible||prog!==pShown) kick(); },{passive:true});
     function remedir(){ W=holder.clientWidth;H=holder.clientHeight;camera.aspect=W/H;camera.updateProjectionMatrix();renderer.setSize(W,H); medirIns(); cfgMedir(); prog=calcProg(); kick(); }
     addEventListener("resize",remedir);
-    // CFG · El lienzo puede cambiar de tamaño sin ningún resize: al quitar el preloader aparece la barra de scroll
+    // CFG · El lienzo puede cambiar de tamaño sin ningún resize: aparece la barra de scroll
     // (unos 15 px en Windows) y las tarjetas, las guías y el centrado de la cámara quedaban medidos con el ancho viejo.
     if("ResizeObserver" in window) new ResizeObserver(()=>{ const w=holder.clientWidth, h=holder.clientHeight; if(w&&h&&(w!==W||h!==H)) remedir(); }).observe(holder);
     // CFG · Al cambiar de idioma cambian los anchos de las tarjetas: se vuelven a medir (y a pintar) en el fotograma siguiente.
@@ -2191,15 +2153,13 @@ html.lenis,html.lenis body{height:auto}
     cfgMedir();
     prog=pShown=calcProg(); updatePhases(pShown); updateImmersive(pShown);
     // PERF · El primer fotograma sale cuando los shaders están compilados (ver «compilando», arriba). Antes, ese primer
-    // render esperaba al compilador con todo parado, bajo el preloader.
+    // render esperaba al compilador con todo parado.
     const arranca=()=>{ if(listo) return; listo=true; kick(); };
     Promise.all(compilando).then(arranca,arranca);
-    // PERF · Al pulsar Entrar se pinta un fotograma nuevo: el lienzo estaba oculto bajo el preloader.
-    const preEnt=document.getElementById("preEnter"); if(preEnt) preEnt.addEventListener("click",()=>kick());
     if(window.__navPinta) window.__navPinta();
    }catch(err){ console.error('[dome] fallo en el setup 3D:', err); document.body.classList.remove("run"); }
   }).catch(function(err){ console.error('[dome] no se pudo cargar Three.js:', err); });
-  // PERF · three.js (655 KB) no se pide hasta que el navegador ha pintado por primera vez (el preloader): así no compite
+  // PERF · three.js (655 KB) no se pide hasta que el navegador ha pintado por primera vez: así no compite
   // con la foto del héroe ni con las fuentes. Si en 2 s no hay pintado (pestaña en segundo plano), arranca igual. Después,
   // como siempre, en el primer rato libre.
   const arrancaDomo=()=>{ if('requestIdleCallback' in window) requestIdleCallback(function(){startDome();},{timeout:2000}); else setTimeout(startDome,1200); };
