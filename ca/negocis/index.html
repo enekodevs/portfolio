@@ -153,6 +153,7 @@ body::before{transition:opacity .8s .25s ease;
   box-shadow:0 10px 34px rgba(0,0,0,.45);
   transform:translateY(calc(100% + 48px));transition:transform .45s cubic-bezier(.2,.9,.2,1);
 }
+.flotante:not(.dentro){visibility:hidden}
 .flotante.dentro{transform:none}
 .flotante:hover{background:var(--amarillo-claro)}
 
@@ -377,7 +378,7 @@ main:has(#lista:empty) .solo-js,main:has(#lista:empty) .encabezados{display:none
   .portada,.censo,.contacto{min-height:0}
 }
 </style>
-<script src="/vendor/consent.js?v=20261222" defer></script>
+<script src="/vendor/consent.js?v=20261223" defer></script>
     <script src="https://chatbot-eneko.chatbot-eneko.workers.dev/widget.js" data-cliente="enekodevs" defer></script>
 </head>
 <body>
@@ -415,8 +416,8 @@ setTimeout(function(){
 
   <!-- 1. portada -->
   <section class="portada hoja" id="portada">
-    <h1>La teva web, a terminis. <em>Als 24 mesos</em> és teva.</h1>
-    <p class="bajada">La pagues en 24 quotes i després és teva; el domini, des del primer dia. Si ho prefereixes, d'un sol cop.</p>
+    <h1>La teva web: <em>590 €</em> d'un sol cop, o a terminis.</h1>
+    <p class="bajada">IVA inclòs. D'un sol cop és teva des del primer dia; a terminis, als 24 mesos. El domini és teu sempre.</p>
     <div class="fila-cta">
       <a class="accion" href="#contacto">Explica'm què et passa <span class="fl">→</span></a>
       <a class="accion-2" href="#diagnostico">Veure els 9 problemes</a>
@@ -454,8 +455,8 @@ setTimeout(function(){
   <section class="hoja" id="precios">
     <h2 class="titulo-seccion">I si vols la web sencera</h2>
     <div class="tarifas">
-      <div class="tarifa"><h3>A terminis</h3><p>105 € per començar. Als 24 mesos s'acaben els 20 € de la web i és teva. Continuen sols els 9 € de tenir-la allotjada i cuidada: t'aviso un mes abans i et dones de baixa quan vulguis. Endur-te-la, amb el seu codi, són 50 €, una vegada.</p><div class="n">29 €/mes</div></div>
       <div class="tarifa"><h3>D'un sol cop</h3><p>La web sencera pagada de cop i teva des del primer dia. Te l'allotjo i la cuido amb la Web Segura, 9 €/mes, o te l'emportes llesta per allotjar-la on vulguis, sense quota.</p><div class="n">590 €</div></div>
+      <div class="tarifa"><h3>A terminis</h3><p>105 € per començar. Als 24 mesos s'acaben els 20 € de la web i és teva. Continuen sols els 9 € de tenir-la allotjada i cuidada: t'aviso un mes abans i et dones de baixa quan vulguis. Endur-te-la, amb el seu codi, són 50 €, una vegada.</p><div class="n">29 €/mes</div></div>
       <div class="tarifa"><h3>Que l'editis tu</h3><p>Amb panell propi: canvies textos, preus i fotos sense trucar a ningú.</p><div class="n">1.190 €</div></div>
       <div class="tarifa"><h3>Reserves per internet</h3><p>Agenda, confirmacions i recordatoris. Sense alta a part. Amb la web pagada d'un sol cop, necessita la Web Segura, 9 €/mes.</p><div class="n">15 €/mes</div></div>
     </div>
@@ -477,7 +478,7 @@ setTimeout(function(){
     <div id="ancla-cta"></div>
     <h2>Passa'm l'adreça<br>i la miro jo.</h2>
     <div class="fila-cta">
-      <a class="accion" href="https://wa.me/34617575495?text=Hola%20Eneko%2C%20mi%20web%20es%3A%20">WhatsApp <span class="fl">→</span></a>
+      <a class="accion" href="https://wa.me/34617575495?text=Hola%20Eneko%2C%20la%20meva%20web%20%C3%A9s%3A%20">WhatsApp <span class="fl">→</span></a>
       <a class="accion-2" href="mailto:eneko.devs@gmail.com?subject=Mi%20web">eneko.devs@gmail.com</a>
     </div>
     <p class="contacto-pie">Et contesto en menys de 48 h. Si prefereixes trucar: <a href="tel:+34617575495">617 575 495</a>.</p>
@@ -514,7 +515,7 @@ setTimeout(function(){
   <span>Eneko Navarrete</span><span>desenvolupament web</span><span>Berguedà, Barcelona</span>
   <span><a href="/ca/">enekodevs.com</a></span>
   <span><a href="/ca/aviso-legal">Avís legal</a></span><span><a href="/condiciones">Condiciones</a></span>
-<div class="fse-ue" style="max-width:1200px;margin:28px auto 8px;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;font-size:13px;line-height:1.5"><span class="fse-logos" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:#fff;padding:10px 14px;border-radius:4px;max-width:100%;box-sizing:border-box"><img src="/brand/departament-empresa-treball.png" alt="Generalitat de Catalunya. Departament d'Empresa i Treball" width="216" height="44" loading="lazy" style="display:block;max-width:100%;height:auto"><img src="/brand/ue-cofinancat.png" alt="Cofinançat per la Unió Europea" width="208" height="50" loading="lazy" style="display:block;max-width:100%;height:auto"></span><p style="margin:0;max-width:640px;opacity:.85">Aquesta actuació està impulsada i subvencionada pel Departament d'Empresa i Treball i cofinançada per la Unió Europea mitjançant el Fons Social Europeu Plus. <a href="/ca/sobre#fse">Més informació</a></p></div>
+<div class="fse-ue" style="max-width:1200px;margin:28px auto 8px;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;font-size:13px;line-height:1.5"><span class="fse-logos" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:#fff;padding:10px 14px;border-radius:4px;max-width:100%;box-sizing:border-box"><img src="/brand/departament-empresa-treball.png" alt="Generalitat de Catalunya. Departament d'Empresa i Treball" width="216" height="44" loading="lazy" style="display:block;max-width:100%;height:auto"><img src="/brand/ue-cofinancat.png" alt="Cofinançat per la Unió Europea" width="208" height="50" loading="lazy" style="display:block;max-width:100%;height:auto"></span><p style="margin:0;max-width:640px">Aquesta actuació està impulsada i subvencionada pel Departament d'Empresa i Treball i cofinançada per la Unió Europea mitjançant el Fons Social Europeu Plus. <a href="/ca/sobre#fse">Més informació</a></p></div>
 </footer>
 
 <script>

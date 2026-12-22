@@ -450,15 +450,15 @@ details[open] > .plan-summary { border-radius: 16px 16px 0 0; }
 <section class="masthead" id="inicio" aria-labelledby="titulo-principal">
   <div class="hero wrap">
     <div class="hero-copy">
-      <h1 id="titulo-principal">Tú llevas la actividad.<br><span>Tu web, las reservas.</span></h1>
-      <p>Webs y reservas para negocios de deporte y ocio. Tus clientes encuentran la información y eligen su turno, aunque tú estés dando clase.</p>
+      <h1 id="titulo-principal">Tu web, 590 €.<br><span>IVA incluido.</span></h1>
+      <p>Para negocios pequeños de cualquier oficio. De una vez o a plazos. Y si trabajas con cita o por turnos, puedes añadir reservas.</p>
       <div class="hero-actions">
         <a class="button" href="#precios">Ver precios <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
         <a class="button secondary" href="#producto">Ver qué recibes</a>
       </div>
     </div>
     <figure class="hero-visual">
-      <img src="/negocios/precios/img/reservas-kayak.webp" width="1536" height="1024" fetchpriority="high" decoding="async" alt="Ejemplo ilustrativo de reservas de kayak: turnos con aforo y confirmación en el móvil.">
+      <img src="/negocios/precios/img/reservas-kayak-800.webp" srcset="/negocios/precios/img/reservas-kayak-800.webp 800w, /negocios/precios/img/reservas-kayak.webp 1536w" sizes="(min-width:900px) 620px, 92vw" width="1536" height="1024" fetchpriority="high" decoding="async" alt="Ejemplo ilustrativo de reservas de kayak: turnos con aforo y confirmación en el móvil.">
       <figcaption><strong>Turnos, aforo y confirmaciones.</strong><span>Ejemplo ilustrativo · Escuela de kayak</span></figcaption>
     </figure>
   </div>
@@ -484,7 +484,7 @@ details[open] > .plan-summary { border-radius: 16px 16px 0 0; }
           <a href="#precios">Ver el plan Presencia <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
         </div>
         <figure>
-          <img src="/negocios/precios/img/web-centro-yoga.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Ejemplo de una web para un centro de yoga, con horarios, mapa, llamada y WhatsApp en ordenador y móvil.">
+          <img src="/negocios/precios/img/web-centro-yoga-800.webp" srcset="/negocios/precios/img/web-centro-yoga-800.webp 800w, /negocios/precios/img/web-centro-yoga.webp 1536w" sizes="(min-width:900px) 620px, 92vw" width="1536" height="1024" loading="lazy" decoding="async" alt="Ejemplo de una web para un centro de yoga, con horarios, mapa, llamada y WhatsApp en ordenador y móvil.">
           <figcaption>Ejemplo ilustrativo · Centro de yoga</figcaption>
         </figure>
       </article>
@@ -495,7 +495,7 @@ details[open] > .plan-summary { border-radius: 16px 16px 0 0; }
           <a href="#precios">Ver las formas de pago <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
         </div>
         <figure>
-          <img src="/negocios/precios/img/web-centro-ecuestre.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Ejemplo de web de un centro ecuestre y entrega de su propiedad con la opción de pago único.">
+          <img src="/negocios/precios/img/web-centro-ecuestre-800.webp" srcset="/negocios/precios/img/web-centro-ecuestre-800.webp 800w, /negocios/precios/img/web-centro-ecuestre.webp 1536w" sizes="(min-width:900px) 620px, 92vw" width="1536" height="1024" loading="lazy" decoding="async" alt="Ejemplo de web de un centro ecuestre y entrega de su propiedad con la opción de pago único.">
           <figcaption>Ejemplo ilustrativo · Centro ecuestre · Pago único</figcaption>
         </figure>
       </article>
@@ -509,6 +509,38 @@ details[open] > .plan-summary { border-radius: 16px 16px 0 0; }
       </div>
       <div class="pricing-meta"><p class="tax">Todos los precios llevan el IVA incluido.</p><p>Abre cada opción para ver el alta, el total y qué incluye.</p></div>
       <div class="plans">
+        <details>
+          <summary class="plan-summary">
+            <h3 class="plan-name">De una vez</h3>
+            <span class="price"><span class="amount">590</span><span class="unit"> €</span></span>
+            <span class="tagline">Pagas una vez. La web es tuya desde el primer día.</span>
+            <span class="toggle" aria-hidden="true"></span>
+          </summary>
+          <div class="plan-body">
+            <div class="terms">
+              <p class="purchase-copy">Pagas tu web una vez, sin permanencia. Te la alojamos y la cuidamos con la Web Segura, 9 €/mes, o te la llevas lista, con el código y el dominio a tu nombre, para alojarla donde quieras, sin cuota.</p>
+              <dl class="payment">
+                <div><dt>Web con diseño propio<span>Pago único, IVA incluido</span></dt><dd>590 €</dd></div>
+                <div><dt>Versión editable<span>Para cambiarla tú. Pago único, IVA incluido</span></dt><dd>1.190 €</dd></div>
+              </dl>
+              <p class="ownership"><strong>Si le añades reservas, contestador o el panel a la web de 590 €,</strong> necesitan la Web Segura, 9 €/mes, activa para funcionar. Si la das de baja, dejan de funcionar. El panel de la versión editable va incluido y no necesita la Web Segura.</p>
+              <!-- WEB-20 (Eneko, 15-sep-2026): la web de una vez la alojamos y la
+                   cuidamos con la Web Segura por defecto; quien prefiera alojarla
+                   por su cuenta se la lleva lista, sin cuota. Fuente: catalogo-datos.mjs,
+                   MANTENIMIENTO_DE_LOS_MODULOS.quienAlojaLaWebDeUnaVez. D1 y decision 4
+                   (modulos y panel de la editable) siguen escritos arriba. -->
+            </div>
+            <div class="columns">
+              <div><h4>Incluye</h4><ul>
+                <li>La web es tuya desde el primer día.</li>
+                <li>Más secciones.</li><li>Diseño propio.</li>
+              </ul></div>
+              <div class="excluded"><h4>No incluye</h4><ul>
+                <li>Edición por tu cuenta en la versión de 590 €: la versión editable cuesta 1.190 €.</li>
+              </ul></div>
+            </div>
+          </div>
+        </details>
         <details>
           <summary class="plan-summary">
             <h3 class="plan-name">Presencia</h3>
@@ -569,38 +601,6 @@ details[open] > .plan-summary { border-radius: 16px 16px 0 0; }
                 <li>Bonos de diez sesiones.</li><li>Abonados con cuota.</li>
                 <li>Asignar monitor y caballo a la vez.</li>
                 <li>Páginas extra y diseño a medida.</li>
-              </ul></div>
-            </div>
-          </div>
-        </details>
-        <details>
-          <summary class="plan-summary">
-            <h3 class="plan-name">De una vez</h3>
-            <span class="price"><span class="amount">590</span><span class="unit"> €</span></span>
-            <span class="tagline">Pagas una vez. La web es tuya desde el primer día.</span>
-            <span class="toggle" aria-hidden="true"></span>
-          </summary>
-          <div class="plan-body">
-            <div class="terms">
-              <p class="purchase-copy">Pagas tu web una vez, sin permanencia. Te la alojamos y la cuidamos con la Web Segura, 9 €/mes, o te la llevas lista, con el código y el dominio a tu nombre, para alojarla donde quieras, sin cuota.</p>
-              <dl class="payment">
-                <div><dt>Web con diseño propio<span>Pago único, IVA incluido</span></dt><dd>590 €</dd></div>
-                <div><dt>Versión editable<span>Para cambiarla tú. Pago único, IVA incluido</span></dt><dd>1.190 €</dd></div>
-              </dl>
-              <p class="ownership"><strong>Si le añades reservas, contestador o el panel a la web de 590 €,</strong> necesitan la Web Segura, 9 €/mes, activa para funcionar. Si la das de baja, dejan de funcionar. El panel de la versión editable va incluido y no necesita la Web Segura.</p>
-              <!-- WEB-20 (Eneko, 15-sep-2026): la web de una vez la alojamos y la
-                   cuidamos con la Web Segura por defecto; quien prefiera alojarla
-                   por su cuenta se la lleva lista, sin cuota. Fuente: catalogo-datos.mjs,
-                   MANTENIMIENTO_DE_LOS_MODULOS.quienAlojaLaWebDeUnaVez. D1 y decision 4
-                   (modulos y panel de la editable) siguen escritos arriba. -->
-            </div>
-            <div class="columns">
-              <div><h4>Incluye</h4><ul>
-                <li>La web es tuya desde el primer día.</li>
-                <li>Más secciones.</li><li>Diseño propio.</li>
-              </ul></div>
-              <div class="excluded"><h4>No incluye</h4><ul>
-                <li>Edición por tu cuenta en la versión de 590 €: la versión editable cuesta 1.190 €.</li>
               </ul></div>
             </div>
           </div>
@@ -758,7 +758,7 @@ details[open] > .plan-summary { border-radius: 16px 16px 0 0; }
   <span><a href="/negocios/">Los 9 problemas</a></span><span><a href="/negocios/chatbot-para-tu-negocio/">Chatbot para tu negocio</a></span><span><a href="/negocios/diseno-web-manresa-bergueda/">Diseño web en Manresa</a></span><span><a href="/negocios/diseno-web-berga-bergueda/">Diseño web en Berga</a></span>
   <span><a href="/">enekodevs.com</a></span>
   <span><a href="/aviso-legal">Aviso legal</a></span><span><a href="/condiciones">Condiciones</a></span>
-<div class="fse-ue" style="max-width:1200px;margin:28px auto 8px;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;font-size:13px;line-height:1.5"><span class="fse-logos" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:#fff;padding:10px 14px;border-radius:4px;max-width:100%;box-sizing:border-box"><img src="/brand/departament-empresa-treball.png" alt="Generalitat de Catalunya. Departament d'Empresa i Treball" width="216" height="44" loading="lazy" style="display:block;max-width:100%;height:auto"><img src="/brand/ue-cofinancat.png" alt="Cofinançat per la Unió Europea" width="208" height="50" loading="lazy" style="display:block;max-width:100%;height:auto"></span><p style="margin:0;max-width:640px;opacity:.85">Aquesta actuació està impulsada i subvencionada pel Departament d'Empresa i Treball i cofinançada per la Unió Europea mitjançant el Fons Social Europeu Plus. <a href="/sobre#fse">Más información</a></p></div>
+<div class="fse-ue" style="max-width:1200px;margin:28px auto 8px;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;font-size:13px;line-height:1.5"><span class="fse-logos" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:#fff;padding:10px 14px;border-radius:4px;max-width:100%;box-sizing:border-box"><img src="/brand/departament-empresa-treball.png" alt="Generalitat de Catalunya. Departament d'Empresa i Treball" width="216" height="44" loading="lazy" style="display:block;max-width:100%;height:auto"><img src="/brand/ue-cofinancat.png" alt="Cofinançat per la Unió Europea" width="208" height="50" loading="lazy" style="display:block;max-width:100%;height:auto"></span><p lang="ca" style="margin:0;max-width:640px">Aquesta actuació està impulsada i subvencionada pel Departament d'Empresa i Treball i cofinançada per la Unió Europea mitjançant el Fons Social Europeu Plus. <a href="/sobre#fse">Más información</a></p></div>
 </footer>
 
 </div>
@@ -799,6 +799,6 @@ details[open] > .plan-summary { border-radius: 16px 16px 0 0; }
   });
 })();
 </script>
-<script src="/vendor/consent.js?v=20261222" defer></script>
+<script src="/vendor/consent.js?v=20261223" defer></script>
 </body>
 </html>

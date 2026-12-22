@@ -15,28 +15,28 @@
 <meta property="og:url" content="https://enekodevs.com/servicios">
 <meta property="og:title" content="Servicios: páginas web y herramientas a medida — Eneko Navarrete">
 <meta property="og:description" content="Páginas web para negocios desde 590 €, IVA incluido. Y herramientas a medida: calculadoras, presupuestos, configuradores 3D y paneles.">
-<meta property="og:image" content="https://enekodevs.com/brand/enekodevs-open-graph-1200x630.png">
+<meta property="og:image" content="https://enekodevs.com/brand/enekodevs-webs-es-1200x630.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="enekodevs — Aplicaciones web técnicas a medida">
+<meta property="og:image:alt" content="enekodevs — Páginas web para negocios, 590 € IVA incluido">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="ca_ES">
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Servicios: páginas web y herramientas a medida — Eneko Navarrete">
 <meta name="twitter:description" content="Páginas web para negocios desde 590 €, IVA incluido. Y herramientas a medida: calculadoras, presupuestos, configuradores 3D y paneles.">
-<meta name="twitter:image" content="https://enekodevs.com/brand/enekodevs-open-graph-1200x630.png">
-<meta name="twitter:image:alt" content="enekodevs — Aplicaciones web técnicas a medida">
+<meta name="twitter:image" content="https://enekodevs.com/brand/enekodevs-webs-es-1200x630.png">
+<meta name="twitter:image:alt" content="enekodevs — Páginas web para negocios, 590 € IVA incluido">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "@id": "https://enekodevs.com/servicios#service",
-  "name": "Eneko Navarrete — Desarrollo de aplicaciones web a medida",
+  "name": "Eneko Navarrete — Páginas web para negocios",
   "url": "https://enekodevs.com/servicios",
   "email": "eneko.devs@gmail.com",
-  "areaServed": ["España", "Cataluña"],
-  "serviceType": ["Desarrollo web a medida", "Aplicaciones de cálculo", "Configuradores de producto 3D", "Herramientas de presupuesto", "Dashboards", "PWA", "Webs en Framer"],
+  "areaServed": ["Berguedà", "Bages", "España"],
+  "serviceType": ["Diseño de páginas web para negocios", "Reservas por internet", "Webs en Framer", "Calculadoras y configuradores a medida"],
   "founder": {
     "@type": "Person",
     "@id": "https://enekodevs.com/#person",
@@ -70,7 +70,7 @@
   :root{
     /* Sube la burbuja del chat: en la esquina hay etiquetas (FASE/NODOS) y se solapaban. */
     --acg-abajo:88px;
-    --paper:#f2f0ea;--paper-2:#eae7df;--card:#fbfaf6;--ink:#15171a;--ink-2:#3c4147;--ink-3:#727880;
+    --paper:#f2f0ea;--paper-2:#eae7df;--card:#fbfaf6;--ink:#15171a;--ink-2:#3c4147;--ink-3:#666c74;
     --plum:#26202b;--plum-2:#1b1620;
     --cobalt:#946412;--cobalt-2:#6f4b0c;--amber:#e6a92e;--amber-soft:#c9962b;--green:#c9962b;
     --line:rgba(21,23,26,.12);--line-2:rgba(21,23,26,.24);
@@ -104,7 +104,7 @@
   .theme-toggle svg{width:16px;height:16px}
   .theme-toggle .ic-sun{display:none}.theme-toggle .ic-moon{display:block}
   [data-theme="dark"] .theme-toggle .ic-sun{display:block}[data-theme="dark"] .theme-toggle .ic-moon{display:none}
-  @media(max-width:520px){.brand .n span{display:none}.lang button{padding:5px 6px}.nav-ctl .btn,.theme-toggle{display:none}}
+  @media(max-width:520px){.brand .n span{display:none}.lang button{padding:5px 4px;min-width:27px;min-height:40px}.nav-ctl .btn,.theme-toggle{display:none}}
   .wa-top{width:38px;height:38px;flex:none;border-radius:50%;background:var(--amber);color:#26202b;display:grid;place-items:center;transition:transform .2s var(--ease)}
   .wa-top:hover{transform:translateY(-1px)}
   .wa-top svg{width:20px;height:20px}
@@ -159,12 +159,14 @@
     .nlinks{order:9;flex-basis:100%;gap:18px;font-size:.68rem;margin-top:8px;padding:9px 0 3px;
       border-top:1px solid var(--line);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
     .nlinks::-webkit-scrollbar{display:none}
+    .nlinks{margin-top:0;padding:0 40px 0 0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+    .nlinks a{padding:13px 0}
     .nlinks a{white-space:nowrap}
   }
 
   /* ---------- HERO-LITE ---------- */
   .hero{padding:150px 0 60px}
-  .hero h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(2.6rem,8vw,6rem);letter-spacing:-.04em;line-height:.94;text-transform:uppercase;margin:.2em 0 0}
+  .hero h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(min(2.6rem,12vw),8vw,6rem);letter-spacing:-.04em;line-height:.94;text-transform:uppercase;margin:.2em 0 0}
   .hero .lead{max-width:46ch;font-size:clamp(1.05rem,1.7vw,1.32rem);color:var(--ink-2);font-weight:500;margin-top:26px}
 
   section{position:relative}.pad{padding:clamp(64px,11vh,110px) 0}
@@ -320,7 +322,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#f2f0ea">
-<script src="/vendor/consent.js?v=20261222" defer></script>
+<script src="/vendor/consent.js?v=20261223" defer></script>
     <script src="https://chatbot-eneko.chatbot-eneko.workers.dev/widget.js" data-cliente="enekodevs" defer></script>
 </head>
 <body>
@@ -330,7 +332,7 @@
 <!-- TOPBAR -->
 <header>
   <div class="nav">
-    <a class="brand" href="/"><span class="mono-mark" aria-hidden="true"><img class="mk-light" src="/brand/enekodevs-icon-primary.svg" alt="" width="24" height="24" decoding="async"><img class="mk-dark" src="/brand/enekodevs-icon-reversed.svg" alt="" width="24" height="24" decoding="async"></span><span class="n">Eneko Navarrete<span>Design Engineer</span></span></a>
+    <a class="brand" href="/"><span class="mono-mark" aria-hidden="true"><img class="mk-light" src="/brand/enekodevs-icon-primary.svg" alt="" width="24" height="24" decoding="async"><img class="mk-dark" src="/brand/enekodevs-icon-reversed.svg" alt="" width="24" height="24" decoding="async"></span><span class="n">Eneko Navarrete<span>Páginas web</span></span></a>
     <nav class="nlinks">
       <a href="/" data-i18n="nav.home">Inicio</a>
       <a href="/trabajo" data-i18n="nav.work">Trabajo</a>
@@ -369,9 +371,9 @@
 <section class="pad" id="web" style="padding-bottom:0">
   <div class="wrap">
     <h2 class="kicker-h2" style="margin-top:0">La web de tu negocio</h2>
-    <ul class="tw"><li><b>Web entera</b><strong>590 €</strong><p>La pagas una vez y es tuya desde el primer día.</p></li><li><b>A plazos</b><strong>29 €/mes</strong><p>105 € para empezar y 24 cuotas. Alojamiento y cuidado incluidos.</p></li><li><b>Con panel propio</b><strong>1.190 €</strong><p>Cambias tú los textos, los precios y las fotos.</p></li><li><b>Reservas por internet</b><strong>15 €/mes</strong><p>Agenda, confirmaciones y recordatorios.</p></li></ul>
+    <ul class="tw"><li><b>Web entera</b><strong>590 €</strong><p>La pagas una vez y es tuya desde el primer día.</p></li><li><b>A plazos</b><strong>29 €/mes</strong><p>Una página de hasta 5 secciones. 105 € para empezar y 24 cuotas: 801 € en total, con alojamiento y cuidado.</p></li><li><b>Con panel propio</b><strong>1.190 €</strong><p>Cambias tú los textos, los precios y las fotos.</p></li><li><b>Reservas por internet</b><strong>15 €/mes</strong><p>Agenda, confirmaciones y recordatorios.</p></li></ul>
     <p class="tw-pie">IVA incluido. Las reservas necesitan además el mantenimiento: va dentro de la web a plazos, o son 9 €/mes si la pagaste de una vez.</p>
-    <div class="tw-cta"><a class="btn" href="https://wa.me/34617575495?text=Hola%20Eneko%2C%20tengo%20un%20negocio%20y%20quiero%20una%20web.%20Te%20explico%3A%20" target="_blank" rel="noopener">Escríbeme por WhatsApp</a><a href="/negocios/precios/">Ver todos los precios</a></div>
+    <div class="tw-cta"><a class="btn" href="https://wa.me/34617575495?text=Hola%20Eneko%2C%20tengo%20un%20negocio%20y%20quiero%20una%20web.%20Te%20explico%3A%20" target="_blank" rel="noopener">Escríbeme por WhatsApp</a><a href="/negocios/precios/#precios">Ver todos los precios</a></div>
   </div>
 </section>
 
@@ -381,12 +383,12 @@
     <span class="eyebrow" data-i18n="serv.eyebrow">Herramientas a medida</span>
     <h2 class="kicker-h2 sweep" data-i18n-html="serv.title">Productos, no <em>plantillas.</em></h2>
     <div class="cards">
-      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-calculation.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.1.t">Aplicaciones de cálculo</h3><p data-i18n="serv.1.p">Calculadoras de ingeniería, costes, dimensionado o energía. Motor matemático testeado y resultados en tiempo real.</p></article>
-      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-quoting.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.2.t">Herramientas de presupuesto</h3><p data-i18n="serv.2.p">Cotizadores con tarifas, descuentos, IVA y exportación a PDF/XLSX. Tu comercial cierra venta desde el móvil.</p></article>
-      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-configurator.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.3.t">Configuradores de producto</h3><p data-i18n="serv.3.p">El cliente elige medidas, materiales y acabados; la app calcula precio y envía el pedido al ERP o por email.</p></article>
-      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-3d-viewer.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.4.t">Visualizadores 3D técnicos</h3><p data-i18n="serv.4.p">Modelos paramétricos en navegador con Three.js: rotación, capas, mediciones y exportación a OBJ/DXF.</p></article>
-      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-dashboard.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.5.t">Paneles para tu equipo</h3><p data-i18n="serv.5.p">Usuarios, cifras, facturas y permisos en un solo sitio, cada uno con su acceso.</p></article>
-      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-pwa.png" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.6.t">Aplicación en el móvil</h3><p data-i18n="serv.6.p">Se instala como una app, funciona sin conexión y tiene tu propio dominio.</p></article>
+      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-calculation.webp" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.1.t">Aplicaciones de cálculo</h3><p data-i18n="serv.1.p">Calculadoras de ingeniería, costes, dimensionado o energía. Motor matemático testeado y resultados en tiempo real.</p></article>
+      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-quoting.webp" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.2.t">Herramientas de presupuesto</h3><p data-i18n="serv.2.p">Cotizadores con tarifas, descuentos, IVA y exportación a PDF/XLSX. Tu comercial cierra venta desde el móvil.</p></article>
+      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-configurator.webp" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.3.t">Configuradores de producto</h3><p data-i18n="serv.3.p">El cliente elige medidas, materiales y acabados; la app calcula precio y envía el pedido al ERP o por email.</p></article>
+      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-3d-viewer.webp" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.4.t">Visualizadores 3D técnicos</h3><p data-i18n="serv.4.p">Modelos paramétricos en navegador con Three.js: rotación, capas, mediciones y exportación a OBJ/DXF.</p></article>
+      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-dashboard.webp" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.5.t">Paneles para tu equipo</h3><p data-i18n="serv.5.p">Usuarios, cifras, facturas y permisos en un solo sitio, cada uno con su acceso.</p></article>
+      <article class="ncard reveal"><div class="service-visual" aria-hidden="true"><img src="/visuals/services/service-pwa.webp" width="720" height="720" alt="" loading="lazy" decoding="async"></div><h3 data-i18n="serv.6.t">Aplicación en el móvil</h3><p data-i18n="serv.6.p">Se instala como una app, funciona sin conexión y tiene tu propio dominio.</p></article>
     </div>
     <p class="serv-framer reveal" data-i18n-html="serv.framer">¿Prefieres una web que tu equipo edite sin tocar código? También la hago en <strong>Framer</strong>: con su CMS para que actualices tú los contenidos y, donde hace falta, piezas a medida en código (3D, efectos). Un ejemplo: <a href="https://bloque-norte.framer.website/" target="_blank" rel="noopener">Bloque Norte →</a></p>
   </div>
@@ -395,7 +397,7 @@
 <!-- PROCESO · intro + SCROLL-THROUGH DE FASES -->
 <section class="prun-intro">
   <div class="wrap">
-    <span class="eyebrow" data-i18n="proc.eyebrow">Cómo trabajo</span>
+    <span class="eyebrow" data-i18n="proc.eyebrow">Cómo trabajo las herramientas a medida</span>
     <h2 class="pi-title sweep" data-i18n-html="proc.title">Un ritmo semanal, <em>demos cada viernes.</em></h2>
     <p class="pi-lead" data-i18n="proc.lead">Sin agencias por medio. Sin meses de silencio. Cada semana hay algo que tocar y una decisión por tomar.</p>
   </div>
@@ -485,9 +487,9 @@
     <span class="eyebrow" data-i18n="qa.eyebrow">Preguntas frecuentes</span>
     <h2 class="kicker-h2 sweep" data-i18n-html="qa.title">Lo que sueles <em>preguntar.</em></h2>
     <div class="faq-grid">
-      <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">01</span><span class="faq-main"><span class="faq-stat words">Cálculo · 3D · datos</span><h3 data-i18n="qa.1.q">¿Qué tipo de software desarrollas?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.1.a">Software técnico a medida: calculadoras de ingeniería, herramientas de presupuesto, configuradores de producto, visualizadores 3D en navegador y dashboards de operación. Lógica testeada y datos persistentes, no plantillas. Si tu equipo repite un cálculo en Excel o tus clientes piden algo que no existe en el mercado, es justo lo que construyo.</p></div></details>
+      <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">01</span><span class="faq-main"><span class="faq-stat words">Webs · herramientas</span><h3 data-i18n="qa.1.q">¿Qué haces?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.1.a">Páginas web para negocios: 590 €, IVA incluido. Y cuando el caso lo pide, herramientas a medida: calculadoras, presupuestos, configuradores 3D y paneles.</p></div></details>
       <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">02</span><span class="faq-main"><span class="faq-stat">Directo</span><h3 data-i18n="qa.2.q">¿Trabajas directamente con el cliente o a través de una agencia?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.2.a">Directo, sin agencias ni intermediarios. Hablas con la persona que escribe el código. Cada lunes priorizamos juntos lo siguiente y cada viernes hay una demo que puedes tocar; no hay meses de silencio ni presupuestos que se hinchan por el camino.</p></div></details>
-      <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">03</span><span class="faq-main"><span class="faq-stat">3–5 días</span><h3 data-i18n="qa.3.q">¿Cuándo veo el primer resultado?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.3.a">La primera spec técnica y el presupuesto cerrado llegan en 3–5 días desde la conversación inicial. A partir de ahí entrego una versión desplegada cada semana, con demo los viernes. Ves avances reales desde la primera semana, no una única entrega al final del proyecto.</p></div></details>
+      <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">03</span><span class="faq-main"><span class="faq-stat">3–5 días</span><h3 data-i18n="qa.3.q">¿Cuándo veo el primer resultado?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.3.a">En las herramientas a medida: la primera spec técnica y el presupuesto cerrado llegan en 3–5 días desde la conversación inicial. A partir de ahí entrego una versión desplegada cada semana, con demo los viernes. Ves avances reales desde la primera semana, no una única entrega al final del proyecto.</p></div></details>
       <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">04</span><span class="faq-main"><span class="faq-stat">100% tuyo</span><h3 data-i18n="qa.4.q">¿De quién es el código cuando terminamos?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.4.a">Tuyo, desde el primer día. El código vive en tu repositorio de GitHub durante todo el proyecto. Al cerrar recibes un handover técnico con runbook y métricas conectadas, así que puedes auditarlo, ampliarlo con otra persona o mantenerlo tú mismo, sin depender de mí.</p></div></details>
       <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">05</span><span class="faq-main"><span class="faq-stat">Tú eliges</span><h3 data-i18n="qa.5.q">¿Qué pasa después de lanzar?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.5.a">Tú eliges: un plan de mantenimiento mensual (hosting al día, copias y cambios), evolutivos por horas, o te llevas el código y operas solo. No hay permanencia obligatoria. El objetivo es que la herramienta siga funcionando, la mantenga quien la mantenga.</p></div></details>
       <details class="faq-card reveal" name="service-faq"><summary><span class="faq-no">06</span><span class="faq-main"><span class="faq-stat words">Lógica propia</span><h3 data-i18n="qa.6.q">¿En qué se diferencia esto de una plantilla o un no-code?</h3></span><span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer"><p data-i18n="qa.6.a">Una plantilla te da una forma; yo resuelvo tu lógica concreta: el cálculo, las reglas de negocio, las exportaciones y la integración con tu ERP o tu email. Separo esa lógica del resto para poder ampliarla o mantenerla sin rehacer el producto entero.</p></div></details>
@@ -511,7 +513,7 @@
   <span class="n">ENEKO NAVARRETE</span>
   <div class="foot-nav"><a href="/" data-i18n="nav.home">Inicio</a><a href="/trabajo" data-i18n="nav.work">Trabajo</a><a href="/domeslab" data-i18n="nav.caso">Caso DomesLab</a><a href="/contacto" data-i18n="nav.contact">Contacto</a><a href="/negocios/">Webs para negocios</a><a href="/negocios/precios/">Precios</a><a href="/negocios/diseno-web-manresa-bergueda/">Diseño web en Manresa</a><a href="/negocios/diseno-web-berga-bergueda/">Diseño web en Berga</a><a href="/aviso-legal">Aviso legal</a><a href="/condiciones">Condiciones</a></div>
   <span>eneko.devs@gmail.com</span>
-</div><div class="fse-ue" style="max-width:1200px;margin:28px auto 8px;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;font-size:13px;line-height:1.5"><span class="fse-logos" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:#fff;padding:10px 14px;border-radius:4px;max-width:100%;box-sizing:border-box"><img src="/brand/departament-empresa-treball.png" alt="Generalitat de Catalunya. Departament d'Empresa i Treball" width="216" height="44" loading="lazy" style="display:block;max-width:100%;height:auto"><img src="/brand/ue-cofinancat.png" alt="Cofinançat per la Unió Europea" width="208" height="50" loading="lazy" style="display:block;max-width:100%;height:auto"></span><p style="margin:0;max-width:640px;opacity:.85">Aquesta actuació està impulsada i subvencionada pel Departament d'Empresa i Treball i cofinançada per la Unió Europea mitjançant el Fons Social Europeu Plus. <a href="/sobre#fse">Más información</a></p></div>
+</div><div class="fse-ue" style="max-width:1200px;margin:28px auto 8px;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;font-size:13px;line-height:1.5"><span class="fse-logos" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:#fff;padding:10px 14px;border-radius:4px;max-width:100%;box-sizing:border-box"><img src="/brand/departament-empresa-treball.png" alt="Generalitat de Catalunya. Departament d'Empresa i Treball" width="216" height="44" loading="lazy" style="display:block;max-width:100%;height:auto"><img src="/brand/ue-cofinancat.png" alt="Cofinançat per la Unió Europea" width="208" height="50" loading="lazy" style="display:block;max-width:100%;height:auto"></span><p lang="ca" style="margin:0;max-width:640px">Aquesta actuació està impulsada i subvencionada pel Departament d'Empresa i Treball i cofinançada per la Unió Europea mitjançant el Fons Social Europeu Plus. <a href="/sobre#fse">Más información</a></p></div>
 </footer>
 
 <script>
@@ -606,7 +608,7 @@
     "serv.5.t":"Paneles para tu equipo","serv.5.p":"Usuarios, cifras, facturas y permisos en un solo sitio, cada uno con su acceso.",
     "serv.framer":"¿Prefieres una web que tu equipo edite sin tocar código? También la hago en <strong>Framer</strong>: con su CMS para que actualices tú los contenidos y, donde hace falta, piezas a medida en código (3D, efectos). Un ejemplo: <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte →</a>",
     "serv.6.t":"Aplicación en el móvil","serv.6.p":"Se instala como una app, funciona sin conexión y tiene tu propio dominio.",
-    "proc.eyebrow":"Cómo trabajo","proc.title":"Un ritmo semanal, <em>demos cada viernes.</em>","proc.lead":"Sin agencias por medio. Sin meses de silencio. Cada semana hay algo que tocar y una decisión por tomar.","proc.deliv":"Entregable",
+    "proc.eyebrow":"Cómo trabajo las herramientas a medida","proc.title":"Un ritmo semanal, <em>demos cada viernes.</em>","proc.lead":"Sin agencias por medio. Sin meses de silencio. Cada semana hay algo que tocar y una decisión por tomar.","proc.deliv":"Entregable",
     "proc.p1.fase":"Fase 01","proc.p1.time":"30–45 min","proc.p1.t":"Conversación inicial","proc.p1.p":"Me cuentas el problema y lo que has probado. Salimos con un mini-diagnóstico por escrito y una primera estimación de alcance.","proc.p1.deliv":"Documento de una página con objetivo, riesgos y siguiente paso.",
     "proc.p2.fase":"Fase 02","proc.p2.time":"3–5 días","proc.p2.t":"Spec corta y propuesta","proc.p2.p":"Convierto la conversación en un documento técnico breve: qué se construye, qué no, cómo se mide el éxito, en cuántas iteraciones y a qué precio.","proc.p2.deliv":"Spec + presupuesto cerrado por fases.","proc.p2.pf":"Convierto la conversación en un documento técnico breve: qué se construye, qué no, cómo se mide el éxito y a qué precio.",
     "proc.p3.fase":"Fase 03","proc.p3.time":"Cada viernes","proc.p3.t":"Iteraciones semanales con demo","proc.p3.p":"Cada lunes priorizamos juntos lo de la semana. El código está en tu GitHub desde el día uno. Sin sorpresas al final.","proc.p3.deliv":"App desplegada cada semana en staging + nota de cambios.","proc.p3.pf":"Cada lunes priorizamos juntos. El código está en tu GitHub desde el día uno. Sin sorpresas al final.",
@@ -618,9 +620,9 @@
     "why.3.t":"Construyo pensando en el futuro","why.3.p":"Separo la lógica del producto para poder ampliarlo o mantenerlo sin rehacerlo.",
     "why.4.t":"Entrega continua y auditable","why.4.p":"Lint, typecheck y tests en cada PR. Despliegue automático en cada push a main. Cada cambio, reversible.",
     "qa.eyebrow":"Preguntas frecuentes","qa.title":"Lo que sueles <em>preguntar.</em>",
-    "qa.1.q":"¿Qué tipo de software desarrollas?","qa.1.a":"Software técnico a medida: calculadoras de ingeniería, herramientas de presupuesto, configuradores de producto, visualizadores 3D en navegador y dashboards de operación. Lógica testeada y datos persistentes, no plantillas. Si tu equipo repite un cálculo en Excel o tus clientes piden algo que no existe en el mercado, es justo lo que construyo.",
+    "qa.1.q":"¿Qué haces?","qa.1.a":"Páginas web para negocios: 590 €, IVA incluido. Y cuando el caso lo pide, herramientas a medida: calculadoras, presupuestos, configuradores 3D y paneles.",
     "qa.2.q":"¿Trabajas directamente con el cliente o a través de una agencia?","qa.2.a":"Directo, sin agencias ni intermediarios. Hablas con la persona que escribe el código. Cada lunes priorizamos juntos lo siguiente y cada viernes hay una demo que puedes tocar; no hay meses de silencio ni presupuestos que se hinchan por el camino.",
-    "qa.3.q":"¿Cuándo veo el primer resultado?","qa.3.a":"La primera spec técnica y el presupuesto cerrado llegan en 3–5 días desde la conversación inicial. A partir de ahí entrego una versión desplegada cada semana, con demo los viernes. Ves avances reales desde la primera semana, no una única entrega al final del proyecto.",
+    "qa.3.q":"¿Cuándo veo el primer resultado?","qa.3.a":"En las herramientas a medida: la primera spec técnica y el presupuesto cerrado llegan en 3–5 días desde la conversación inicial. A partir de ahí entrego una versión desplegada cada semana, con demo los viernes. Ves avances reales desde la primera semana, no una única entrega al final del proyecto.",
     "qa.4.q":"¿De quién es el código cuando terminamos?","qa.4.a":"Tuyo, desde el primer día. El código vive en tu repositorio de GitHub durante todo el proyecto. Al cerrar recibes un handover técnico con runbook y métricas conectadas, así que puedes auditarlo, ampliarlo con otra persona o mantenerlo tú mismo, sin depender de mí.",
     "qa.5.q":"¿Qué pasa después de lanzar?","qa.5.a":"Tú eliges: un plan de mantenimiento mensual (hosting al día, copias y cambios), evolutivos por horas, o te llevas el código y operas solo. No hay permanencia obligatoria. El objetivo es que la herramienta siga funcionando, la mantenga quien la mantenga.",
     "qa.6.q":"¿En qué se diferencia esto de una plantilla o un no-code?","qa.6.a":"Una plantilla te da una forma; yo resuelvo tu lógica concreta: el cálculo, las reglas de negocio, las exportaciones y la integración con tu ERP o tu email. Separo esa lógica del resto para poder ampliarla o mantenerla sin rehacer el producto entero.",
@@ -640,7 +642,7 @@
     "serv.5.t":"Taulers per al teu equip","serv.5.p":"Usuaris, xifres, factures i permisos en un sol lloc, cadascú amb el seu accés.",
     "serv.framer":"Prefereixes una web que el teu equip editi sense tocar codi? També la faig amb <strong>Framer</strong>: amb el seu CMS perquè actualitzis tu els continguts i, on cal, peces a mida en codi (3D, efectes). Un exemple: <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte →</a>",
     "serv.6.t":"Aplicació al mòbil","serv.6.p":"S'instal·la com una app, funciona sense connexió i té el teu propi domini.",
-    "proc.eyebrow":"Com treballo","proc.title":"Un ritme setmanal, <em>demos cada divendres.</em>","proc.lead":"Sense agències pel mig. Sense mesos de silenci. Cada setmana hi ha alguna cosa per tocar i una decisió per prendre.","proc.deliv":"Entregable",
+    "proc.eyebrow":"Com treballo les eines a mida","proc.title":"Un ritme setmanal, <em>demos cada divendres.</em>","proc.lead":"Sense agències pel mig. Sense mesos de silenci. Cada setmana hi ha alguna cosa per tocar i una decisió per prendre.","proc.deliv":"Entregable",
     "proc.p1.fase":"Fase 01","proc.p1.time":"30–45 min","proc.p1.t":"Conversa inicial","proc.p1.p":"M'expliques el problema i el que has provat. En sortim amb un mini-diagnòstic per escrit i una primera estimació d'abast.","proc.p1.deliv":"Document d'una pàgina amb objectiu, riscos i següent pas.",
     "proc.p2.fase":"Fase 02","proc.p2.time":"3–5 dies","proc.p2.t":"Spec curta i proposta","proc.p2.p":"Converteixo la conversa en un document tècnic breu: què es construeix, què no, com es mesura l'èxit, en quantes iteracions i a quin preu.","proc.p2.deliv":"Spec + pressupost tancat per fases.","proc.p2.pf":"Converteixo la conversa en un document tècnic breu: què es construeix, què no, com es mesura l'èxit i a quin preu.",
     "proc.p3.fase":"Fase 03","proc.p3.time":"Cada divendres","proc.p3.t":"Iteracions setmanals amb demo","proc.p3.p":"Cada dilluns prioritzem junts el de la setmana. El codi és al teu GitHub des del primer dia. Sense sorpreses al final.","proc.p3.deliv":"App desplegada cada setmana a staging + nota de canvis.","proc.p3.pf":"Cada dilluns prioritzem junts. El codi és al teu GitHub des del primer dia. Sense sorpreses al final.",
@@ -652,9 +654,9 @@
     "why.3.t":"Construeixo pensant en el futur","why.3.p":"Separo la lògica del producte per poder ampliar-lo o mantenir-lo sense refer-lo.",
     "why.4.t":"Lliurament continu i auditable","why.4.p":"Lint, typecheck i tests a cada PR. Desplegament automàtic a cada push a main. Cada canvi, reversible.",
     "qa.eyebrow":"Preguntes freqüents","qa.title":"El que sols <em>preguntar.</em>",
-    "qa.1.q":"Quin tipus de programari desenvolupes?","qa.1.a":"Programari tècnic a mida: calculadores d'enginyeria, eines de pressupost, configuradors de producte, visualitzadors 3D al navegador i dashboards d'operació. Lògica provada i dades persistents, no plantilles. Si el teu equip repeteix un càlcul a l'Excel o els teus clients demanen alguna cosa que no existeix al mercat, és just el que construeixo.",
+    "qa.1.q":"Què fas?","qa.1.a":"Pàgines web per a negocis: 590 €, IVA inclòs. I quan el cas ho demana, eines a mida: calculadores, pressupostos, configuradors 3D i taulers.",
     "qa.2.q":"Treballes directament amb el client o a través d'una agència?","qa.2.a":"Directe, sense agències ni intermediaris. Parles amb la persona que escriu el codi. Cada dilluns prioritzem junts el següent i cada divendres hi ha una demo que pots tocar; no hi ha mesos de silenci ni pressupostos que s'inflen pel camí.",
-    "qa.3.q":"Quan veig el primer resultat?","qa.3.a":"La primera spec tècnica i el pressupost tancat arriben en 3–5 dies des de la conversa inicial. A partir d'aquí entrego una versió desplegada cada setmana, amb demo els divendres. Veus avenços reals des de la primera setmana, no una única entrega al final del projecte.",
+    "qa.3.q":"Quan veig el primer resultat?","qa.3.a":"En les eines a mida: la primera spec tècnica i el pressupost tancat arriben en 3–5 dies des de la conversa inicial. A partir d'aquí entrego una versió desplegada cada setmana, amb demo els divendres. Veus avenços reals des de la primera setmana, no una única entrega al final del projecte.",
     "qa.4.q":"De qui és el codi quan acabem?","qa.4.a":"Teu, des del primer dia. El codi viu al teu repositori de GitHub durant tot el projecte. En tancar reps un handover tècnic amb runbook i mètriques connectades, així que pots auditar-lo, ampliar-lo amb una altra persona o mantenir-lo tu mateix, sense dependre de mi.",
     "qa.5.q":"Què passa després de llançar?","qa.5.a":"Tu tries: un pla de manteniment mensual (hosting al dia, còpies i canvis), evolutius per hores, o t'endús el codi i operes sol. No hi ha permanència obligatòria. L'objectiu és que l'eina segueixi funcionant, la mantingui qui la mantingui.",
     "qa.6.q":"En què es diferencia això d'una plantilla o un no-code?","qa.6.a":"Una plantilla et dóna una forma; jo resolc la teva lògica concreta: el càlcul, les regles de negoci, les exportacions i la integració amb el teu ERP o el teu email. Separo aquesta lògica de la resta per poder ampliar-la o mantenir-la sense refer el producte sencer.",
@@ -674,7 +676,7 @@
     "serv.5.t":"Dashboards for your team","serv.5.p":"Users, figures, invoices and permissions in one place, each person with their own access.",
     "serv.framer":"Prefer a website your team can edit without touching code? I also build it in <strong>Framer</strong>: with its CMS so you update the content yourself and, where needed, custom pieces in code (3D, effects). One example: <a href=\"https://bloque-norte.framer.website/\" target=\"_blank\" rel=\"noopener\">Bloque Norte →</a>",
     "serv.6.t":"An app on the phone","serv.6.p":"Installs like an app, works offline and lives on your own domain.",
-    "proc.eyebrow":"How I work","proc.title":"A weekly rhythm, <em>demos every Friday.</em>","proc.lead":"No agencies in between. No months of silence. Every week there's something to touch and a decision to make.","proc.deliv":"Deliverable",
+    "proc.eyebrow":"How I work on custom tools","proc.title":"A weekly rhythm, <em>demos every Friday.</em>","proc.lead":"No agencies in between. No months of silence. Every week there's something to touch and a decision to make.","proc.deliv":"Deliverable",
     "proc.p1.fase":"Phase 01","proc.p1.time":"30–45 min","proc.p1.t":"Initial conversation","proc.p1.p":"You tell me the problem and what you've tried. We come out with a written mini-diagnosis and a first scope estimate.","proc.p1.deliv":"One-page document with goal, risks and next step.",
     "proc.p2.fase":"Phase 02","proc.p2.time":"3–5 days","proc.p2.t":"Short spec and proposal","proc.p2.p":"I turn the conversation into a brief technical document: what gets built, what doesn't, how success is measured, in how many iterations and at what price.","proc.p2.deliv":"Spec + fixed quote by phases.","proc.p2.pf":"I turn the conversation into a brief technical document: what gets built, what doesn't, how success is measured and at what price.",
     "proc.p3.fase":"Phase 03","proc.p3.time":"Every Friday","proc.p3.t":"Weekly iterations with a demo","proc.p3.p":"Every Monday we prioritise the week together. The code is in your GitHub from day one. No surprises at the end.","proc.p3.deliv":"App deployed to staging every week + changelog.","proc.p3.pf":"Every Monday we prioritise together. The code is in your GitHub from day one. No surprises at the end.",
@@ -686,9 +688,9 @@
     "why.3.t":"I build with the future in mind","why.3.p":"I separate the product logic so it can be extended or maintained without rebuilding it.",
     "why.4.t":"Continuous, auditable delivery","why.4.p":"Lint, typecheck and tests on every PR. Automatic deployment on every push to main. Every change, reversible.",
     "qa.eyebrow":"Frequently asked questions","qa.title":"What people usually <em>ask.</em>",
-    "qa.1.q":"What kind of software do you build?","qa.1.a":"Custom technical software: engineering calculators, quoting tools, product configurators, in-browser 3D viewers and operations dashboards. Tested logic and persistent data, not templates. If your team keeps redoing a calculation in Excel, or your clients ask for something the market doesn't offer, that's exactly what I build.",
+    "qa.1.q":"What do you do?","qa.1.a":"Websites for small businesses: €590, VAT included. And when the case calls for it, custom tools: calculators, quoting, 3D configurators and dashboards.",
     "qa.2.q":"Do you work directly with the client or through an agency?","qa.2.a":"Directly, no agencies or middlemen. You talk to the person writing the code. Every Monday we prioritise what's next together and every Friday there's a demo you can touch; no months of silence and no quotes that balloon along the way.",
-    "qa.3.q":"When do I see the first result?","qa.3.a":"The first technical spec and the fixed quote arrive within 3–5 days of the initial conversation. From there I ship a deployed version every week, with a demo on Fridays. You see real progress from week one, not a single delivery at the end of the project.",
+    "qa.3.q":"When do I see the first result?","qa.3.a":"For custom tools: the first technical spec and the fixed quote arrive within 3–5 days of the initial conversation. From there I ship a deployed version every week, with a demo on Fridays. You see real progress from week one, not a single delivery at the end of the project.",
     "qa.4.q":"Who owns the code when we're done?","qa.4.a":"You do, from day one. The code lives in your GitHub repository throughout the project. At the close you get a technical handover with a runbook and connected metrics, so you can audit it, extend it with someone else or maintain it yourself, without depending on me.",
     "qa.5.q":"What happens after launch?","qa.5.a":"You choose: a monthly maintenance plan (hosting kept up to date, backups and changes), enhancements by the hour, or you take the code and run it yourself. There's no mandatory lock-in. The goal is for the tool to keep working, whoever maintains it.",
     "qa.6.q":"How is this different from a template or a no-code tool?","qa.6.a":"A template gives you a shape; I solve your specific logic: the calculation, the business rules, the exports and the integration with your ERP or your email. I keep that logic separate from the rest so it can be extended or maintained without rebuilding the whole product.",

@@ -344,6 +344,11 @@
       // Aun con el z-index al maximo, la burbuja seguia asomando sobre «Rechazar»:
       // mientras el banner esta, se esconde entera.
       "body:has(#" + ROOT_ID + ") [data-acg-tema]{display:none!important}" +
+      // En escritorio va a la derecha: a la izquierda tapaba el boton principal de la
+      // portada. Y mientras esta, el foco y el final de la pagina no quedan debajo.
+      "@media(min-width:900px){#" + ROOT_ID + "{left:auto}}" +
+      "html:has(#" + ROOT_ID + "){scroll-padding-bottom:200px}" +
+      "body:has(#" + ROOT_ID + "){padding-bottom:190px}" +
       "@keyframes eneko-consent-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}" +
       "#" +
       ROOT_ID +
@@ -351,14 +356,14 @@
       "overflow-wrap:break-word}" +
       "#" +
       ROOT_ID +
-      " .ec-msg a{color:" + AMBER_TXT + ";text-decoration:underline;text-underline-offset:2px}" +
+      " .ec-msg a{color:" + FG + ";text-decoration:underline;text-underline-offset:2px}" +
       "#" +
       ROOT_ID +
       " .ec-actions{display:flex;gap:10px;flex-wrap:wrap;max-width:100%}" +
       "#" +
       ROOT_ID +
       " button{font-family:inherit;font-size:.86rem;font-weight:600;line-height:1;" +
-      "padding:11px 18px;border-radius:999px;cursor:pointer;flex:1 1 auto;" +
+      "padding:11px 18px;min-height:44px;border-radius:999px;cursor:pointer;flex:1 1 auto;" +
       "min-width:110px;max-width:100%;" +
       "transition:transform .18s cubic-bezier(.2,.7,.2,1),opacity .18s}" +
       "#" +
@@ -444,7 +449,7 @@
     actions.appendChild(reject);
     el.appendChild(msg);
     el.appendChild(actions);
-    document.body.appendChild(el);
+    document.body.prepend(el); // el primero al recorrer con el teclado
   }
 
   // API pública mínima: permite revocar/revisar la elección desde otra

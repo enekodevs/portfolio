@@ -15,18 +15,18 @@
 <meta property="og:url" content="https://enekodevs.com/trabajo">
 <meta property="og:title" content="Trabajo — Eneko Navarrete">
 <meta property="og:description" content="Casos y proyectos en producción: DomesLab (SaaS con 3D en tiempo real), Cal Niu y una selección de productos propios, propuestas y exploraciones.">
-<meta property="og:image" content="https://enekodevs.com/brand/enekodevs-open-graph-1200x630.png">
+<meta property="og:image" content="https://enekodevs.com/brand/enekodevs-webs-es-1200x630.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="enekodevs — Aplicaciones web técnicas a medida">
+<meta property="og:image:alt" content="enekodevs — Páginas web para negocios, 590 € IVA incluido">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="ca_ES">
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Trabajo — Eneko Navarrete">
 <meta name="twitter:description" content="Casos y proyectos en producción: DomesLab, Cal Niu y una selección de trabajo técnico.">
-<meta name="twitter:image" content="https://enekodevs.com/brand/enekodevs-open-graph-1200x630.png">
-<meta name="twitter:image:alt" content="enekodevs — Aplicaciones web técnicas a medida">
+<meta name="twitter:image" content="https://enekodevs.com/brand/enekodevs-webs-es-1200x630.png">
+<meta name="twitter:image:alt" content="enekodevs — Páginas web para negocios, 590 € IVA incluido">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -139,7 +139,7 @@
   :root{
     /* Sube la burbuja del chat: en la esquina hay etiquetas (FASE/NODOS) y se solapaban. */
     --acg-abajo:88px;
-    --paper:#f2f0ea;--paper-2:#eae7df;--card:#fbfaf6;--ink:#15171a;--ink-2:#3c4147;--ink-3:#727880;
+    --paper:#f2f0ea;--paper-2:#eae7df;--card:#fbfaf6;--ink:#15171a;--ink-2:#3c4147;--ink-3:#666c74;
     --plum:#26202b;--plum-2:#1b1620;
     --cobalt:#946412;--cobalt-2:#6f4b0c;--amber:#e6a92e;--amber-soft:#c9962b;--green:#c9962b;
     --line:rgba(21,23,26,.12);--line-2:rgba(21,23,26,.24);
@@ -178,7 +178,7 @@
   .theme-toggle svg{width:16px;height:16px}
   .theme-toggle .ic-sun{display:none}.theme-toggle .ic-moon{display:block}
   [data-theme="dark"] .theme-toggle .ic-sun{display:block}[data-theme="dark"] .theme-toggle .ic-moon{display:none}
-  @media(max-width:520px){.brand .n span{display:none}.lang button{padding:5px 6px}.nav-ctl .btn,.theme-toggle{display:none}}
+  @media(max-width:520px){.brand .n span{display:none}.lang button{padding:5px 4px;min-width:27px;min-height:40px}.nav-ctl .btn,.theme-toggle{display:none}}
   .wa-top{width:38px;height:38px;flex:none;border-radius:50%;background:var(--amber);color:#26202b;display:grid;place-items:center;transition:transform .2s var(--ease)}
   .wa-top:hover{transform:translateY(-1px)}
   .wa-top svg{width:20px;height:20px}
@@ -228,12 +228,14 @@
     .nlinks{order:9;flex-basis:100%;gap:18px;font-size:.68rem;margin-top:8px;padding:9px 0 3px;
       border-top:1px solid var(--line);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
     .nlinks::-webkit-scrollbar{display:none}
+    .nlinks{margin-top:0;padding:0 40px 0 0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+    .nlinks a{padding:13px 0}
     .nlinks a{white-space:nowrap}
   }
 
   /* HERO-LITE */
   .hero{padding:150px 0 50px}
-  .hero h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(2.6rem,8vw,6rem);letter-spacing:-.04em;line-height:.94;text-transform:uppercase;margin:.2em 0 0}
+  .hero h1{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(min(2.6rem,12vw),8vw,6rem);letter-spacing:-.04em;line-height:.94;text-transform:uppercase;margin:.2em 0 0}
   .hero .lead{max-width:52ch;font-size:clamp(1.05rem,1.7vw,1.3rem);color:var(--ink-2);font-weight:500;margin-top:24px}
 
   section{position:relative}.pad{padding:clamp(56px,10vh,100px) 0}
@@ -368,7 +370,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#f2f0ea">
-<script src="/vendor/consent.js?v=20261222" defer></script>
+<script src="/vendor/consent.js?v=20261223" defer></script>
     <script src="https://chatbot-eneko.chatbot-eneko.workers.dev/widget.js" data-cliente="enekodevs" defer></script>
 </head>
 <body>
@@ -377,7 +379,7 @@
 
 <header>
   <div class="nav">
-    <a class="brand" href="/"><span class="mono-mark" aria-hidden="true"><img class="mk-light" src="/brand/enekodevs-icon-primary.svg" alt="" width="24" height="24" decoding="async"><img class="mk-dark" src="/brand/enekodevs-icon-reversed.svg" alt="" width="24" height="24" decoding="async"></span><span class="n">Eneko Navarrete<span>Design Engineer</span></span></a>
+    <a class="brand" href="/"><span class="mono-mark" aria-hidden="true"><img class="mk-light" src="/brand/enekodevs-icon-primary.svg" alt="" width="24" height="24" decoding="async"><img class="mk-dark" src="/brand/enekodevs-icon-reversed.svg" alt="" width="24" height="24" decoding="async"></span><span class="n">Eneko Navarrete<span>Páginas web</span></span></a>
     <nav class="nlinks">
       <a href="/" data-i18n="nav.home">Inicio</a>
       <a href="/trabajo" class="on" data-i18n="nav.work">Trabajo</a>
@@ -407,8 +409,8 @@
 <section class="hero" id="top">
   <div class="wrap">
     <span class="eyebrow" data-i18n="work.eyebrow">Trabajo · casos y proyectos</span>
-    <h1 data-i18n-html="work.h1">Lo que funciona hoy<br>y lo que propongo.</h1>
-    <p class="lead" data-i18n="work.lead">Todo el trabajo en una sola galería: webs y productos en producción con enlaces en vivo, junto a rediseños y propuestas — cada cosa dicha por lo que es. Gírala, arrástrala y haz clic en cualquier tarjeta; dentro está DomesLab, el proyecto insignia.</p>
+    <h1 data-i18n-html="work.h1">Lo que ya funciona<br>y lo que puedes probar.</h1>
+    <p class="lead" data-i18n="work.lead">Cal Niu es un proyecto real en el que participo y DomesLab es un producto mío en marcha. Lo que lleva la etiqueta Demo es un negocio inventado: está hecho entero para que puedas tocarlo antes de escribirme.</p>
   </div>
 </section>
 
@@ -420,54 +422,40 @@
 
   <div class="g3d" id="propsGallery" aria-label="Galería de trabajos">
     <div class="g3d__stage">
-      <figure class="g3d-frame" id="aiguarda" data-url="https://aiguarda.enekodevs.com/">
+      <figure class="g3d-frame" id="cal-niu" data-url="">
         <div class="g3d-media">
-          <video src="screenshots/aiguarda.mp4" poster="screenshots/aiguarda-poster.webp" width="1280" height="720" preload="metadata" autoplay muted loop playsinline></video>
-          <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.aiguarda">Web para una marca ficticia de botellas térmicas para clubes de trail. En el configurador 3D puedes girar la botella, elegir el color del cuerpo y la tapa y simular un presupuesto.</p><a class="g3d-olink" target="_blank" rel="noopener" href="https://aiguarda.enekodevs.com/" data-i18n="gal.aiguarda.link">Abrir la demo →</a></div>
-        </div>
-        <figcaption><span class="g3d-badge live" data-i18n="gal.b.demo">Demo en vivo</span><span class="g3d-name">Aiguarda</span></figcaption>
-      </figure>
-      <figure class="g3d-frame" id="bloque-norte" data-url="https://bloque-norte.framer.website/">
-        <div class="g3d-media">
-          <video src="screenshots/bloque-norte.mp4" poster="screenshots/bloque-norte-poster.webp" width="1280" height="720" preload="metadata" autoplay muted loop playsinline></video>
-          <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.bloquenorte">Web de un rocódromo ficticio hecha en Framer: una presa 3D modelada en Blender que gira con el scroll, niebla de magnesio que se mueve sola y sigue al ratón, y los bloques de la semana editables desde el CMS.</p><a class="g3d-olink" target="_blank" rel="noopener" href="https://bloque-norte.framer.website/" data-i18n="gal.livelink">Ver en vivo →</a></div>
-        </div>
-        <figcaption><span class="g3d-badge live" data-i18n="gal.b.demo">Demo en vivo</span><span class="g3d-name">Bloque Norte</span></figcaption>
-      </figure>
-      <figure class="g3d-frame" data-url="" data-w="1.14">
-        <div class="g3d-media">
-          <video src="screenshots/propuesta-aventura.mp4" poster="screenshots/propuesta-aventura-poster.webp" width="1280" height="720" preload="metadata" autoplay muted loop playsinline></video>
-          <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.aventura">Propuesta de web para una empresa de turismo de aventura.</p></div>
-        </div>
-        <figcaption><span class="g3d-badge" data-i18n="gal.b.propuesta">Propuesta</span><span class="g3d-name">Turismo de aventura · Pirineo</span></figcaption>
-      </figure>
-      <figure class="g3d-frame" data-url="https://domeslab.com/">
-        <div class="g3d-media">
-          <video src="screenshots/DomesLab.mp4" poster="screenshots/DomesLab-poster.webp" width="1280" height="720" preload="metadata" autoplay muted loop playsinline></video>
-          <div class="g3d-overlay g3d-overlay--case"><span class="g3d-otag" data-i18n="case.tag">Proyecto insignia · 2025–2026 · en vivo</span><p class="g3d-otitle" data-i18n-html="case.h2">DomesLab — de hoja de cálculo <em>a SaaS.</em></p><p class="g3d-odesc" data-i18n="gal.domeslab">Configurador de domos geodésicos que sustituye la hoja de cálculo: 3D en tiempo real, planos PDF, BOM exportable y pagos con Stripe. Recalcula todo en menos de 200 ms.</p><div class="g3d-ochips"><span>React 18</span><span>TypeScript</span><span>Three.js</span><span>Supabase</span><span>Stripe</span></div><a class="g3d-olink" target="_blank" rel="noopener" href="https://domeslab.com/" data-i18n="case.live">Ver demo en vivo · domeslab.com</a> <a class="g3d-olink" href="/domeslab" data-i18n="case.read">Leer el caso técnico: cómo está construido →</a></div>
-        </div>
-        <figcaption><span class="g3d-badge live" data-i18n="gal.b.live">En vivo</span><span class="g3d-name">DomesLab</span></figcaption>
-      </figure>
-      <figure class="g3d-frame" id="edible-climate-archive" data-url="https://tardigrade.enekodevs.com/">
-        <div class="g3d-media">
-          <video src="screenshots/tardigrade.mp4" poster="screenshots/tardigrade-poster.webp" width="1280" height="720" preload="metadata" autoplay muted loop playsinline></video>
-          <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.tardigrade">Prototipo de divulgación inspirado en Rose McAdoo. Corta una tarta de tardígrado y explora cinco extinciones masivas.</p><a class="g3d-olink" target="_blank" rel="noopener" href="https://tardigrade.enekodevs.com/" data-i18n="gal.livelink">Ver en vivo →</a></div>
-        </div>
-        <figcaption><span class="g3d-badge live" data-i18n="gal.b.demo">Demo en vivo</span><span class="g3d-name">Edible Climate Archive</span></figcaption>
-      </figure>
-      <figure class="g3d-frame" data-url="">
-        <div class="g3d-media">
-          <video src="screenshots/cal-niu.mp4" poster="screenshots/cal-niu-poster.webp" width="1280" height="720" preload="metadata" autoplay muted loop playsinline></video>
+          <video src="screenshots/cal-niu.mp4" poster="screenshots/cal-niu-poster.webp" width="1280" height="720" preload="none" muted loop playsinline></video>
           <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.calniu">Web en producción para un proyecto rural: 5 idiomas, calendario de actividades y voluntariado.</p></div>
         </div>
         <figcaption><span class="g3d-badge live" data-i18n="gal.b.live">En vivo</span><span class="g3d-name">Cal Niu</span></figcaption>
       </figure>
       <figure class="g3d-frame" id="cupo" data-url="/demos/cupo/">
         <div class="g3d-media">
-          <video src="screenshots/cupo.mp4" poster="screenshots/cupo-poster.webp" width="1280" height="720" preload="metadata" autoplay muted loop playsinline></video>
+          <video src="screenshots/cupo.mp4" poster="screenshots/cupo-poster.webp" width="1280" height="720" preload="none" muted loop playsinline></video>
           <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.cupo">Sistema de reservas a medida con tu marca, tus actividades, tus horarios y tus propias reglas.</p><a class="g3d-olink" href="/demos/cupo/" data-i18n="gal.cupo.link">Simular una reserva →</a></div>
         </div>
-        <figcaption><span class="g3d-badge live" data-i18n="gal.cupo.badge">Reservas a medida</span><span class="g3d-name">Cupo</span></figcaption>
+        <figcaption><span class="g3d-badge live" data-i18n="gal.cupo.badge">Demo · Reservas</span><span class="g3d-name">Cupo</span></figcaption>
+      </figure>
+      <figure class="g3d-frame" id="bloque-norte" data-url="https://bloque-norte.framer.website/">
+        <div class="g3d-media">
+          <video src="screenshots/bloque-norte.mp4" poster="screenshots/bloque-norte-poster.webp" width="1280" height="720" preload="none" muted loop playsinline></video>
+          <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.bloquenorte">Web de un rocódromo ficticio hecha en Framer: una presa 3D modelada en Blender que gira con el scroll, niebla de magnesio que se mueve sola y sigue al ratón, y los bloques de la semana editables desde el CMS.</p><a class="g3d-olink" target="_blank" rel="noopener" href="https://bloque-norte.framer.website/" data-i18n="gal.livelink">Ver en vivo →</a></div>
+        </div>
+        <figcaption><span class="g3d-badge live" data-i18n="gal.b.demo">Demo en vivo</span><span class="g3d-name">Bloque Norte</span></figcaption>
+      </figure>
+      <figure class="g3d-frame" data-url="" data-w="1.14">
+        <div class="g3d-media">
+          <video src="screenshots/propuesta-aventura.mp4" poster="screenshots/propuesta-aventura-poster.webp" width="1280" height="720" preload="none" muted loop playsinline></video>
+          <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.aventura">Propuesta de web para una empresa de turismo de aventura.</p></div>
+        </div>
+        <figcaption><span class="g3d-badge" data-i18n="gal.b.propuesta">Propuesta</span><span class="g3d-name">Turismo de aventura · Pirineo</span></figcaption>
+      </figure>
+      <figure class="g3d-frame" id="n8n-reservas" data-url="">
+        <div class="g3d-media">
+          <img src="/screenshots/n8n-reservas-es.webp" width="1600" height="900" alt="El flujo en n8n, del mensaje de WhatsApp a la respuesta, y las tres reglas: la IA solo entiende, la última plaza no se vende dos veces y nada se hace dos veces. Estudio inventado" loading="lazy" decoding="async" draggable="false">
+          <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.n8n">Asistente de reservas por WhatsApp para un estudio de pilates inventado, hecho en n8n con la API oficial de WhatsApp, Google Sheets y OpenAI. La IA solo entiende el mensaje: plazas y saldo salen de la hoja, y la última plaza nunca se vende dos veces. 53 pruebas automáticas.</p></div>
+        </div>
+        <figcaption><span class="g3d-badge" data-i18n="gal.b.auto">Automatización</span><span class="g3d-name" data-i18n="gal.n8n.name">Reservas por WhatsApp con n8n</span></figcaption>
       </figure>
       <figure class="g3d-frame" id="embudo-dm" data-url="https://www.instagram.com/enekodevs/">
         <div class="g3d-media">
@@ -476,12 +464,12 @@
         </div>
         <figcaption><span class="g3d-badge live" data-i18n="gal.b.demo">Demo en vivo</span><span class="g3d-name" data-i18n="gal.embudo.name">Embudo de venta por DM</span></figcaption>
       </figure>
-      <figure class="g3d-frame" id="n8n-reservas" data-url="">
+      <figure class="g3d-frame" data-url="https://domeslab.com/">
         <div class="g3d-media">
-          <img src="/screenshots/n8n-reservas-es.webp" width="1600" height="900" alt="El flujo en n8n, del mensaje de WhatsApp a la respuesta, y las tres reglas: la IA solo entiende, la última plaza no se vende dos veces y nada se hace dos veces. Estudio inventado" loading="lazy" decoding="async" draggable="false">
-          <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.n8n">Asistente de reservas por WhatsApp para un estudio de pilates inventado, hecho en n8n con la API oficial de WhatsApp, Google Sheets y OpenAI. La IA solo entiende el mensaje: plazas y saldo salen de la hoja, y la última plaza nunca se vende dos veces. 53 pruebas automáticas.</p></div>
+          <video src="screenshots/DomesLab.mp4" poster="screenshots/DomesLab-poster.webp" width="1280" height="720" preload="none" muted loop playsinline></video>
+          <div class="g3d-overlay g3d-overlay--case"><span class="g3d-otag" data-i18n="case.tag">Proyecto insignia · 2025–2026 · en vivo</span><p class="g3d-otitle" data-i18n-html="case.h2">DomesLab — de hoja de cálculo <em>a SaaS.</em></p><p class="g3d-odesc" data-i18n="gal.domeslab">Configurador de domos geodésicos que sustituye la hoja de cálculo: 3D en tiempo real, planos PDF, BOM exportable y pagos con Stripe. Recalcula todo en menos de 200 ms.</p><div class="g3d-ochips"><span>React 18</span><span>TypeScript</span><span>Three.js</span><span>Supabase</span><span>Stripe</span></div><a class="g3d-olink" target="_blank" rel="noopener" href="https://domeslab.com/" data-i18n="case.live">Ver demo en vivo · domeslab.com</a> <a class="g3d-olink" href="/domeslab" data-i18n="case.read">Leer el caso técnico: cómo está construido →</a></div>
         </div>
-        <figcaption><span class="g3d-badge" data-i18n="gal.b.auto">Automatización</span><span class="g3d-name" data-i18n="gal.n8n.name">Reservas por WhatsApp con n8n</span></figcaption>
+        <figcaption><span class="g3d-badge live" data-i18n="gal.b.live">En vivo</span><span class="g3d-name">DomesLab</span></figcaption>
       </figure>
       <figure class="g3d-frame" id="nexo" data-url="">
         <div class="g3d-media">
@@ -496,6 +484,20 @@
           <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.edades">Juego de estrategia en tiempo real para móvil. Levanta tu poblado, recoge recursos y avanza de época en época, en el navegador y en apaisado.</p></div>
         </div>
         <figcaption><span class="g3d-badge" data-i18n="gal.edades.badge">Juego propio</span><span class="g3d-name">Edades</span></figcaption>
+      </figure>
+      <figure class="g3d-frame" id="edible-climate-archive" data-url="https://tardigrade.enekodevs.com/">
+        <div class="g3d-media">
+          <video src="screenshots/tardigrade.mp4" poster="screenshots/tardigrade-poster.webp" width="1280" height="720" preload="none" muted loop playsinline></video>
+          <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.tardigrade">Prototipo de divulgación inspirado en Rose McAdoo. Corta una tarta de tardígrado y explora cinco extinciones masivas.</p><a class="g3d-olink" target="_blank" rel="noopener" href="https://tardigrade.enekodevs.com/" data-i18n="gal.livelink">Ver en vivo →</a></div>
+        </div>
+        <figcaption><span class="g3d-badge live" data-i18n="gal.b.demo">Demo en vivo</span><span class="g3d-name">Edible Climate Archive</span></figcaption>
+      </figure>
+      <figure class="g3d-frame" id="aiguarda" data-url="https://aiguarda.enekodevs.com/">
+        <div class="g3d-media">
+          <video src="screenshots/aiguarda.mp4" poster="screenshots/aiguarda-poster.webp" width="1280" height="720" preload="none" muted loop playsinline></video>
+          <div class="g3d-overlay"><p class="g3d-odesc" data-i18n="gal.aiguarda">Web para una marca ficticia de botellas térmicas para clubes de trail. En el configurador 3D puedes girar la botella, elegir el color del cuerpo y la tapa y simular un presupuesto.</p><a class="g3d-olink" target="_blank" rel="noopener" href="https://aiguarda.enekodevs.com/" data-i18n="gal.aiguarda.link">Abrir la demo →</a></div>
+        </div>
+        <figcaption><span class="g3d-badge live" data-i18n="gal.b.demo">Demo en vivo</span><span class="g3d-name">Aiguarda</span></figcaption>
       </figure>
     </div>
   </div>
@@ -517,7 +519,7 @@
 <footer><div class="foot">
   <span class="n">ENEKO NAVARRETE</span>
   <div class="foot-nav"><a href="/" data-i18n="nav.home">Inicio</a><a href="/servicios" data-i18n="nav.services">Servicios</a><a href="/domeslab" data-i18n="nav.caso">Caso DomesLab</a><a href="/contacto" data-i18n="nav.contact">Contacto</a><a href="/negocios/">Webs para negocios</a><a href="/negocios/precios/">Precios</a><a href="/negocios/diseno-web-manresa-bergueda/">Diseño web en Manresa</a><a href="/negocios/diseno-web-berga-bergueda/">Diseño web en Berga</a><a href="/aviso-legal">Aviso legal</a><a href="/condiciones">Condiciones</a></div>
-</div><div class="fse-ue" style="max-width:1200px;margin:28px auto 8px;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;font-size:13px;line-height:1.5"><span class="fse-logos" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:#fff;padding:10px 14px;border-radius:4px;max-width:100%;box-sizing:border-box"><img src="/brand/departament-empresa-treball.png" alt="Generalitat de Catalunya. Departament d'Empresa i Treball" width="216" height="44" loading="lazy" style="display:block;max-width:100%;height:auto"><img src="/brand/ue-cofinancat.png" alt="Cofinançat per la Unió Europea" width="208" height="50" loading="lazy" style="display:block;max-width:100%;height:auto"></span><p style="margin:0;max-width:640px;opacity:.85">Aquesta actuació està impulsada i subvencionada pel Departament d'Empresa i Treball i cofinançada per la Unió Europea mitjançant el Fons Social Europeu Plus. <a href="/sobre#fse">Más información</a></p></div>
+</div><div class="fse-ue" style="max-width:1200px;margin:28px auto 8px;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;font-size:13px;line-height:1.5"><span class="fse-logos" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 28px;background:#fff;padding:10px 14px;border-radius:4px;max-width:100%;box-sizing:border-box"><img src="/brand/departament-empresa-treball.png" alt="Generalitat de Catalunya. Departament d'Empresa i Treball" width="216" height="44" loading="lazy" style="display:block;max-width:100%;height:auto"><img src="/brand/ue-cofinancat.png" alt="Cofinançat per la Unió Europea" width="208" height="50" loading="lazy" style="display:block;max-width:100%;height:auto"></span><p lang="ca" style="margin:0;max-width:640px">Aquesta actuació està impulsada i subvencionada pel Departament d'Empresa i Treball i cofinançada per la Unió Europea mitjançant el Fons Social Europeu Plus. <a href="/sobre#fse">Más información</a></p></div>
 </footer>
 
 <script>
@@ -556,13 +558,13 @@
     "ptitle":"Trabajo — Eneko Navarrete",
     "nav.home":"Inicio","nav.work":"Trabajo","nav.services":"Servicios","nav.caso":"Caso DomesLab","nav.about":"Sobre mí","nav.contact":"Contacto","nav.cta":"Hablemos","nav.theme":"Cambiar entre tema claro y oscuro",
     "work.eyebrow":"Trabajo · casos y proyectos",
-    "work.h1":"Lo que funciona hoy<br>y lo que propongo.",
-    "work.lead":"Todo el trabajo en una sola galería: webs y productos en producción con enlaces en vivo, junto a rediseños y propuestas — cada cosa dicha por lo que es. Gírala, arrástrala y haz clic en cualquier tarjeta; dentro está DomesLab, el proyecto insignia.",
+    "work.h1":"Lo que ya funciona<br>y lo que puedes probar.",
+    "work.lead":"Cal Niu es un proyecto real en el que participo y DomesLab es un producto mío en marcha. Lo que lleva la etiqueta Demo es un negocio inventado: está hecho entero para que puedas tocarlo antes de escribirme.",
     "case.tag":"Proyecto insignia · 2025–2026 · en vivo",
     "case.h2":"DomesLab — de hoja de cálculo <em>a SaaS.</em>",
     "case.live":"Ver demo en vivo · domeslab.com",
     "case.read":"Leer el caso técnico: cómo está construido →",
-    "gal.eyebrow":"En producción y propuestas","gal.livelink":"Ver en vivo →","gal.b.redesign":"Rediseño","gal.b.propuesta":"Propuesta","gal.b.live":"En vivo","gal.b.demo":"Demo en vivo","gal.b.propio":"Producto propio","gal.aventura":"Propuesta de web para una empresa de turismo de aventura.","gal.calniu":"Web en producción para un proyecto rural: 5 idiomas, calendario de actividades y voluntariado.","gal.cupo":"Sistema de reservas a medida con tu marca, tus actividades, tus horarios y tus propias reglas.","gal.cupo.link":"Simular una reserva →","gal.cupo.badge":"Reservas a medida","gal.domeslab":"Configurador de domos geodésicos que sustituye la hoja de cálculo: 3D en tiempo real, planos PDF, BOM exportable y pagos con Stripe. Recalcula todo en menos de 200 ms.",
+    "gal.eyebrow":"En producción y propuestas","gal.livelink":"Ver en vivo →","gal.b.redesign":"Rediseño","gal.b.propuesta":"Propuesta","gal.b.live":"En vivo","gal.b.demo":"Demo en vivo","gal.b.propio":"Producto propio","gal.aventura":"Propuesta de web para una empresa de turismo de aventura.","gal.calniu":"Web en producción para un proyecto rural: 5 idiomas, calendario de actividades y voluntariado.","gal.cupo":"Sistema de reservas a medida con tu marca, tus actividades, tus horarios y tus propias reglas.","gal.cupo.link":"Simular una reserva →","gal.cupo.badge":"Demo · Reservas","gal.domeslab":"Configurador de domos geodésicos que sustituye la hoja de cálculo: 3D en tiempo real, planos PDF, BOM exportable y pagos con Stripe. Recalcula todo en menos de 200 ms.",
     "gal.n8n":"Asistente de reservas por WhatsApp para un estudio de pilates inventado, hecho en n8n con la API oficial de WhatsApp, Google Sheets y OpenAI. La IA solo entiende el mensaje: plazas y saldo salen de la hoja, y la última plaza nunca se vende dos veces. 53 pruebas automáticas.","gal.n8n.name":"Reservas por WhatsApp con n8n","gal.b.auto":"Automatización",
     "gal.aiguarda":"Web para una marca ficticia de botellas térmicas para clubes de trail. En el configurador 3D puedes girar la botella, elegir el color del cuerpo y la tapa y simular un presupuesto.","gal.aiguarda.link":"Abrir la demo →","gal.bloquenorte":"Web de un rocódromo ficticio hecha en Framer: una presa 3D modelada en Blender que gira con el scroll, niebla de magnesio que se mueve sola y sigue al ratón, y los bloques de la semana editables desde el CMS.",
     "gal.embudo":"Vendedor por mensaje directo de Instagram para un gimnasio inventado, montado en ManyChat y en vivo en mi cuenta: tres preguntas, respuesta a las dudas y enlace de reserva. Aparte, una versión con IA que entiende texto libre y nunca escribe precios, en un simulador con 38 pruebas.","gal.embudo.link":"Pruébalo: escribe DEMO por privado a @enekodevs en Instagram →","gal.embudo.name":"Embudo de venta por DM",
@@ -574,14 +576,14 @@
     "ptitle":"Feina — Eneko Navarrete",
     "nav.home":"Inici","nav.work":"Feina","nav.services":"Serveis","nav.caso":"Cas DomesLab","nav.about":"Sobre mi","nav.contact":"Contacte","nav.cta":"Parlem-ne","nav.theme":"Canviar entre tema clar i fosc",
     "work.eyebrow":"Feina · casos i projectes",
-    "work.h1":"El que funciona avui<br>i el que proposo.",
-    "work.lead":"Tota la feina en una sola galeria: webs i productes en producció amb enllaços en directe, juntament amb redissenys i propostes — cada cosa dita per allò que és. Gira-la, arrossega-la i fes clic a qualsevol targeta; a dins hi ha DomesLab, el projecte insígnia.",
+    "work.h1":"El que ja funciona<br>i el que pots provar.",
+    "work.lead":"Cal Niu és un projecte real en què participo i DomesLab és un producte meu en marxa. El que porta l'etiqueta Demo és un negoci inventat: està fet sencer perquè el puguis tocar abans d'escriure'm.",
     "case.tag":"Projecte insígnia · 2025–2026 · en directe",
     "case.h2":"DomesLab — de full de càlcul <em>a SaaS.</em>",
     "case.live":"Veure demo en directe · domeslab.com",
     "gal.tardigrade":"Prototip de divulgació inspirat en Rose McAdoo. Talla un tros de pastís de tardígrad i explora cinc extincions massives.",
     "case.read":"Llegir el cas tècnic: com està construït →",
-    "gal.eyebrow":"En producció i propostes","gal.livelink":"Veure en directe →","gal.b.redesign":"Redisseny","gal.b.propuesta":"Proposta","gal.b.live":"En directe","gal.b.demo":"Demo en directe","gal.b.propio":"Producte propi","gal.aventura":"Proposta de web per a una empresa de turisme d'aventura.","gal.calniu":"Web en producció per a un projecte rural: 5 idiomes, calendari d'activitats i voluntariat.","gal.cupo":"Sistema de reserves a mida amb la teva marca, les teves activitats, els teus horaris i les teves regles.","gal.cupo.link":"Simular una reserva →","gal.cupo.badge":"Reserves a mida","gal.domeslab":"Configurador de cúpules geodèsiques que substitueix el full de càlcul: 3D en temps real, plànols PDF, BOM exportable i pagaments amb Stripe. Ho recalcula tot en menys de 200 ms.",
+    "gal.eyebrow":"En producció i propostes","gal.livelink":"Veure en directe →","gal.b.redesign":"Redisseny","gal.b.propuesta":"Proposta","gal.b.live":"En directe","gal.b.demo":"Demo en directe","gal.b.propio":"Producte propi","gal.aventura":"Proposta de web per a una empresa de turisme d'aventura.","gal.calniu":"Web en producció per a un projecte rural: 5 idiomes, calendari d'activitats i voluntariat.","gal.cupo":"Sistema de reserves a mida amb la teva marca, les teves activitats, els teus horaris i les teves regles.","gal.cupo.link":"Simular una reserva →","gal.cupo.badge":"Demo · Reserves","gal.domeslab":"Configurador de cúpules geodèsiques que substitueix el full de càlcul: 3D en temps real, plànols PDF, BOM exportable i pagaments amb Stripe. Ho recalcula tot en menys de 200 ms.",
     "gal.n8n":"Assistent de reserves per WhatsApp per a un estudi de pilates inventat, fet a n8n amb l'API oficial de WhatsApp, Google Sheets i OpenAI. La IA només entén el missatge: places i saldo surten del full, i l'última plaça mai no es ven dues vegades. 53 proves automàtiques.","gal.n8n.name":"Reserves per WhatsApp amb n8n","gal.b.auto":"Automatització",
     "gal.aiguarda":"Web per a una marca fictícia d’ampolles tèrmiques per a clubs de trail. Al configurador 3D pots girar l’ampolla, triar el color del cos i del tap i simular un pressupost.","gal.aiguarda.link":"Obre la demo →","gal.bloquenorte":"Web d’un rocòdrom fictici feta amb Framer: una presa 3D modelada amb Blender que gira amb el scroll, boira de magnesi que es mou sola i segueix el ratolí, i els blocs de la setmana editables des del CMS.",
     "gal.embudo":"Venedor per missatge directe d'Instagram per a un gimnàs inventat, muntat a ManyChat i en directe al meu compte: tres preguntes, resposta als dubtes i enllaç de reserva. A part, una versió amb IA que entén text lliure i mai no escriu preus, en un simulador amb 38 proves.","gal.embudo.link":"Prova-ho: escriu DEMO per privat a @enekodevs a Instagram →","gal.embudo.name":"Embut de venda per DM",
@@ -592,14 +594,14 @@
     "ptitle":"Work — Eneko Navarrete",
     "nav.home":"Home","nav.work":"Work","nav.services":"Services","nav.caso":"DomesLab case","nav.about":"About","nav.contact":"Contact","nav.cta":"Let's talk","nav.theme":"Toggle light / dark theme",
     "work.eyebrow":"Work · cases and projects",
-    "work.h1":"What's live today<br>and what I propose.",
-    "work.lead":"All the work in one gallery: websites and products in production with live links, alongside redesigns and proposals — each one described for what it is. Spin it, drag it and click any card; inside is DomesLab, the flagship project.",
+    "work.h1":"What's running<br>and what you can try.",
+    "work.lead":"Cal Niu is a real project I take part in and DomesLab is a product of mine that is up and running. Anything labelled Demo is a made-up business, built in full so you can try it before you write to me.",
     "case.tag":"Flagship project · 2025–2026 · live",
     "case.h2":"DomesLab — from spreadsheet <em>to SaaS.</em>",
     "case.live":"See live demo · domeslab.com",
     "gal.tardigrade":"A science communication prototype inspired by Rose McAdoo. Cut a slice of tardigrade cake and explore five mass extinctions.",
     "case.read":"Read the technical case study: how it's built →",
-    "gal.eyebrow":"In production and proposals","gal.livelink":"View live →","gal.b.redesign":"Redesign","gal.b.propuesta":"Proposal","gal.b.live":"Live","gal.b.demo":"Live demo","gal.b.propio":"Own product","gal.aventura":"Website proposal for an adventure-tourism company.","gal.calniu":"Production website for a rural project: 5 languages, activities calendar and volunteering.","gal.cupo":"A tailored booking system built around your brand, activities, schedules and booking rules.","gal.cupo.link":"Simulate a booking →","gal.cupo.badge":"Tailored booking","gal.domeslab":"Geodesic dome configurator that replaces the spreadsheet: real-time 3D, PDF plans, exportable BOM and Stripe payments. It recalculates everything in under 200 ms.",
+    "gal.eyebrow":"In production and proposals","gal.livelink":"View live →","gal.b.redesign":"Redesign","gal.b.propuesta":"Proposal","gal.b.live":"Live","gal.b.demo":"Live demo","gal.b.propio":"Own product","gal.aventura":"Website proposal for an adventure-tourism company.","gal.calniu":"Production website for a rural project: 5 languages, activities calendar and volunteering.","gal.cupo":"A tailored booking system built around your brand, activities, schedules and booking rules.","gal.cupo.link":"Simulate a booking →","gal.cupo.badge":"Demo · Booking","gal.domeslab":"Geodesic dome configurator that replaces the spreadsheet: real-time 3D, PDF plans, exportable BOM and Stripe payments. It recalculates everything in under 200 ms.",
     "gal.n8n":"A WhatsApp booking assistant for a made-up pilates studio, built in n8n with the official WhatsApp Cloud API, Google Sheets and OpenAI. The AI only reads the message: spots and balances come from the sheet, and the last spot is never sold twice. 53 automated tests.","gal.n8n.name":"WhatsApp bookings in n8n","gal.b.auto":"Automation",
     "gal.aiguarda":"Website for a fictional insulated bottle brand for trail running clubs. Use the 3D configurator to rotate the bottle, choose colours for the body and cap, and preview a club quote.","gal.aiguarda.link":"Open the demo →","gal.bloquenorte":"Website for a fictional bouldering gym built in Framer: a 3D hold modelled in Blender that turns as you scroll, chalk mist that drifts on its own and follows the mouse, and the week’s problems editable from the CMS.",
     "gal.embudo":"An Instagram DM sales assistant for a made-up gym, built in ManyChat and live on my account: three quick questions, answers to objections and the booking link. Separately, an AI version that understands free text and never writes prices, in a simulator with 38 automated tests.","gal.embudo.link":"Try it: send DEMO by DM to @enekodevs on Instagram →","gal.embudo.name":"DM sales funnel",
@@ -912,6 +914,22 @@
   }
   window.addEventListener("hashchange", selectLinkedProject);
   selectLinkedProject();
+
+  // Solo se mueve el vídeo de la tarjeta de delante, y solo si la galería está a la vista.
+  // Con autoplay en todos, la página bajaba 12 MB nada más abrirla (medido el 22-dic-2026).
+  var galeriaVisible = false;
+  function videoDelante() {
+    var i = openIndex >= 0 ? openIndex : ((Math.round(p) % N) + N) % N;
+    frames.forEach(function (f, j) {
+      var v = f.querySelector("video"); if (!v) return;
+      if (j === i && galeriaVisible && !document.hidden) { if (v.paused) { var r = v.play(); if (r && r.catch) r.catch(function () {}); } }
+      else if (!v.paused) v.pause();
+    });
+  }
+  if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    new IntersectionObserver(function (es) { galeriaVisible = es[es.length - 1].isIntersecting; videoDelante(); }, { threshold: 0.2 }).observe(scene);
+    setInterval(function () { if (galeriaVisible) videoDelante(); }, 400);
+  }
 
   scene.addEventListener("focusin", function (e) {
     if (!e.target.matches("a:focus-visible")) return;
